@@ -36,7 +36,13 @@ C:\Python27;C:\Python27\Scripts
 * Note: please choose the 32-bit version (586) even if you are working on a 64-bit platform.
 4. Create a directory for `C:\Sikuli`
 5. Download and install the [Sikuli IDE](https://launchpad.net/sikuli/sikulix/1.1.1/+download/sikulixsetup-1.1.1.jar) into this directory. When prompted for options, choose all three packages.
-6. Launch the terminal and run the following commands:
+6. Download and install [7Zip](http://www.7-zip.org/download.html). 
+7. You will need to add the install location to your `PATH` environment variable, much like in step 2 above. The path looks something like this:
+```
+C:\Program Files\7-Zip
+```
+8. You will likely need to restart your computer for the changes to take effect.
+9. Lastly, launch the terminal and run the following commands:
 ```
 git clone https://github.com/YOUR_USER_NAME/iris
 cd iris
