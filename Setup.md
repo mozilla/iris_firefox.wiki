@@ -44,6 +44,7 @@ C:\Program Files\7-Zip
 8. You will likely need to restart your computer for the changes to take effect.
 9. Lastly, launch the terminal and run the following commands:
 ```
+pip install virtualenv
 git clone https://github.com/YOUR_USER_NAME/iris
 cd iris
 virtualenv .
