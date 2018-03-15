@@ -48,7 +48,7 @@ git push origin dropdown_menus
 
 6. They need to create a branch on their fork of Iris and name it `dropdown_menus`. This is easiest to do from the Github web page for your fork, under **Branch** -> **Find or create branch**.
 
-7. Once they have created this branch, they should respond to the original person to tell them that their branch is ready for your code.
+7. Once they have created this branch, they should respond to you to say that their branch is ready for your code.
 
 8. Go to the Github web page for your forked repo:
 ```
