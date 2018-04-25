@@ -1,23 +1,14 @@
 ## System requirements
 
 * Supports Mac, Windows and Ubuntu Linux.
-* Requires Java SDK 8 (Mac) or 7/8 (Linux). Does not work with Java 9.
 * All instructions assume that Git is already installed.
-* Please fork this master repo before following steps below.
-* Please note that this project is in its earliest stage and may have issues.
 
 ## Mac instructions:
 
-1. Download and install the [Java 8 JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
-2. In your file `~/.bash_profile`, add this line:
+1. Run the Mac bootstrap script located at /bootstrap/osx_bootstrap.sh
+2. In your console, type the following to run the test suite.
 ```
-export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_161.jdk/Contents/Home
-```
-3. Download and install the [Sikuli IDE](https://launchpad.net/sikuli/sikulix/1.1.1/+download/sikulixsetup-1.1.1.jar). When prompted for options, choose all three packages.
-* Note: Sikuli must be installed in `/Applications/Sikuli`
-4. In your console, type the following to run the test suite.
-```
-git clone https://github.com/YOUR_USER_NAME/iris
+git clone https://github.com/mozilla/iris
 cd iris
 virtualenv .
 source bin/activate
@@ -28,24 +19,17 @@ iris
 ## Windows instructions:
 
 1. Install Python 2.7
-2. Add the following paths to your system environment variable for PATH:
+2. Download and install [Tesseract](https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-setup-3.05.01.exe).
+3. Download and install [7Zip](http://www.7-zip.org/download.html). 
+4. Add the following paths to your system environment variable for PATH:
 ```
-C:\Python27;C:\Python27\Scripts
+C:\Python27;C:\Python27\Scripts;C:\Program Files\Tesseract-OCR;C:\Program Files\7-Zip
 ```
-3. Download and install the [Java 8 JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
-* Note: please choose the 32-bit version (586) even if you are working on a 64-bit platform.
-4. Create a directory for `C:\Sikuli`
-5. Download and install the [Sikuli IDE](https://launchpad.net/sikuli/sikulix/1.1.1/+download/sikulixsetup-1.1.1.jar) into this directory. When prompted for options, choose all three packages.
-6. Download and install [7Zip](http://www.7-zip.org/download.html). 
-7. You will need to add the install location to your `PATH` environment variable, much like in step 2 above. The path looks something like this:
-```
-C:\Program Files\7-Zip
-```
-8. You will likely need to restart your computer for the changes to take effect.
-9. Lastly, launch the terminal and run the following commands:
+5. You will likely need to restart your computer for the changes to take effect.
+6. Lastly, launch the terminal and run the following commands:
 ```
 pip install virtualenv
-git clone https://github.com/YOUR_USER_NAME/iris
+git clone https://github.com/mozilla/iris
 cd iris
 virtualenv .
 Scripts\activate
@@ -55,8 +39,6 @@ iris
 
 ## Ubuntu Linux instructions:
 
-Note: We are having some problems on Linux at the moment, but the tests can be run via a workaround.
-
 1. Launch the terminal and run the following commands:
 ```
 cd ~
@@ -65,20 +47,12 @@ cd iris
 cd bootstrap
 ./linux_bootstrap.sh
 ```
-2. Create a directory under your home directory called `Sikuli`.
-```
-mkdir ~/Sikuli
-```
-3. Download and install the [Sikuli IDE](https://launchpad.net/sikuli/sikulix/1.1.1/+download/sikulixsetup-1.1.1.jar) into this directory. When prompted for options, choose all three packages.
-4. Return to your terminal and run the following commands:
+Note: This will take around 10 minutes to download, compile, and install dependencies.
+2. Run the following commands:
 ```
 cd ~/iris
 virtualenv .
 source bin/activate
 pip install -e .
+iris
 ```
-5. This next line is the workaround. We will invoke the test suite via java instead of python.
-```
-java -cp ~/Sikuli/sikulix.jar org.python.util.jython ./iris/iris.py
-```
-    
