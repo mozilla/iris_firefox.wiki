@@ -48,6 +48,7 @@ cd bootstrap
 ./linux_bootstrap.sh
 ```
 Note: This will take around 10 minutes to download, compile, and install dependencies.
+
 2. Run the following commands:
 ```
 cd ~/iris
