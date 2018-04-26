@@ -42,7 +42,7 @@ iris
 1. Launch the terminal and run the following commands:
 ```
 cd ~
-git clone https://github.com/YOUR_USER_NAME/iris
+git clone https://github.com/mozilla/iris
 cd iris
 cd bootstrap
 ./linux_bootstrap.sh
