@@ -5,16 +5,24 @@
 
 ## Mac instructions:
 
-1. Run the Mac bootstrap script located at /bootstrap/osx_bootstrap.sh
-2. In your console, type the following to run the test suite.
+1. Clone the Iris repo.
 ```
 git clone https://github.com/mozilla/iris
 cd iris
+```
+2. Run the Mac bootstrap script.
+```
+cd ~/iris
+./bootstrap/osx_bootstrap.sh
+```
+3. Run the test suite.
+```
 virtualenv .
 source bin/activate
 pip install -e .
 iris
 ````
+
 
 ## Windows instructions:
 
