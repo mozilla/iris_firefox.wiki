@@ -54,6 +54,7 @@ Note: This will take around 10 minutes to download, compile, and install depende
 cd ~/iris
 virtualenv .
 source bin/activate
+pip install xlib
 pip install -e .
 iris
 ```
