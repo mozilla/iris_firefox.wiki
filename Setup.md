@@ -31,7 +31,7 @@ iris
 3. Download and install [7Zip](http://www.7-zip.org/download.html). 
 4. Add the following paths to your system environment variable for PATH:
 ```
-C:\Python27;C:\Python27\Scripts;C:\Program Files\Tesseract-OCR;C:\Program Files\7-Zip
+C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Tesseract-OCR;C:\Program Files\7-Zip
 ```
 5. You will likely need to restart your computer for the changes to take effect.
 6. Lastly, launch the terminal and run the following commands:
