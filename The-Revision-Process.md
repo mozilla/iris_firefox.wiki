@@ -1,3 +1,13 @@
+**THIS PAGE IS OUTDATED.**
+
+New version coming soon.
+
+Leaving old information for posterity.
+
+
+***
+
+
 For Iris, we are using what we call a "revision" model, which means we encourage people to pair up and jointly work on code together. The goal is faster learning and iteration, and hopefully more test cases.
 
 
