@@ -20,6 +20,7 @@ All work in Iris is tracked in Github issues. When you have been assigned an iss
     * `git push origin issue75`
 * Send message that it is ready for review
 * After code has been approved, you will get a message on the Github issue that it is ready for a PR
+    * Do not create a PR until you get this approval
 * Create a PR against the "dev" branch
     * In the PR note, include the text "Closes #XXX" where "XXX" is the issue number
     * If you accidentally create a PR against "master" or another branch, delete PR and start over
