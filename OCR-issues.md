@@ -7,7 +7,7 @@ Open questions:
 * What are the exact failures from the OCR unit tests? Which lines are asserting false? If you have debug output, include it here.
 * How close are the returned text results to what's on screen? 
 * What are common errors in the OCR text results?
-* What influences the accuracy of OCR?
+* What influences the accuracy of OCR? Region size? Text color? Other?
 * Is OCR for Regions working as well as full-screen OCR?
 * How do our OCR results compare to Sikuli?
 * Is OCR something we can rely on or not? How much of the problem is in Tesseract vs Iris?
