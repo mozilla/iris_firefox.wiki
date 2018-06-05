@@ -1,6 +1,6 @@
-Due to intermittent issues with OCR, we need to decide how much effort we want to invest in fixing it, or whether OCR support is something that we will postpone in Iris until a later date.
+Due to intermittent issues with OCR, we need to decide how much effort we want to invest in fixing it, or whether OCR support in Iris is something that we will postpone until a later date.
 
-In order to monitor our progress, it is important to leave the current unit test for OCR unchanged. 
+In order to monitor our progress, it is important to **leave the current unit test for OCR unchanged**. 
 
 Open questions:
 * Why are results so different across machines, even on the same platform? If they are using the same libraries, shouldn't they be the same?
