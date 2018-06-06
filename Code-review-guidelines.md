@@ -4,12 +4,12 @@ At a minimum, code in Iris must meet these standards.
 
 * Code is submitted in proper branch or **it does not get reviewed** (or landed)
     * All code has an open Git issue associated with it 
-    * Code is in a branch named after the issue
+    * Code is in a branch [named after the issue](https://github.com/mozilla/iris/wiki/Iris-Git-workflow)
     * Branch name includes only 'issue' and issue number, and possibly underscores
         * 'issue500'
         * 'issue_500'
         * 'issue_500_501'
-    * No other characters allowed in branch name
+    * **No other characters allowed in branch name**
 * PEP 8 check
     * Run analysis in PyCharm
     * One blank line at end of file
