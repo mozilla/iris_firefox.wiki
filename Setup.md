@@ -15,7 +15,8 @@ cd iris
 cd ~/iris
 ./bootstrap/osx_bootstrap.sh
 ```
-3. Run the test suite.
+3. **Restart** your Mac in order for certain libraries to be recognized.
+4. Run the test suite.
 ```
 virtualenv .
 source bin/activate
