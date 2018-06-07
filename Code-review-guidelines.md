@@ -21,6 +21,10 @@ At a minimum, code in Iris must meet these standards.
     * Comments, logger messages, and assert messages are complete sentences
     * Sentences begin with capitalization
     * Sentences end in periods
+* Patterns
+    * Check for duplicate patterns
+    * Patterns are named intuitively
+    * File names are alphanumeric, lowercase, with or without underscores - no other characters
 * Must pass on all three platforms before landing
     * Developer does this
     * Reviewer does the same whenever possible
