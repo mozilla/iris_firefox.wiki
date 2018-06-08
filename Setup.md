@@ -16,7 +16,8 @@ cd ~/iris
 ./bootstrap/osx_bootstrap.sh
 ```
 3. **Restart** your Mac in order for certain libraries to be recognized.
-4. Run the test suite.
+4. In Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
+5. Run the test suite.
 ```
 virtualenv .
 source bin/activate
