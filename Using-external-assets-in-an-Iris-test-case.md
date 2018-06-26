@@ -1,5 +1,3 @@
-## Using external assets in an Iris test case
-
 We are able to test against live web sites. However, it's not a good idea to depend on the behavior of content that is not under Iris' control. Therefore, you should consider using your own local content in your test case. There are two main options - **local files** and **local web**.
 
 * A **local file** is a dependent file that lives in a reserved location relative to your Iris test. For example, if your test `tests/history/history_menu.py` wishes to access a local file called `foo.jpg`, it would then be located at `tests/history/assets/history_menu/foo.jpg`. You should place the asset(s) there, and create the directory if it does not exist. Also, you do not need to hard-code this location in your test. For convenience, the `BaseTest` class has a method accessible via `self.get_asset_path(file_name)` that will return the fully-qualified path for you. 
