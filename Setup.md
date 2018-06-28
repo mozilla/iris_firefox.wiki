@@ -1,7 +1,6 @@
 ## System requirements
 
 * Supports Mac, Windows and Ubuntu Linux.
-* Note: on Ubuntu Linux, ensure Settings > Displays > "Scale for Menu and Title bars:" is set to 1
 * All instructions assume that Git is already installed.
 
 ## Mac instructions:
@@ -49,6 +48,7 @@ iris
 ```
 
 ## Ubuntu Linux instructions:
+Note: on Ubuntu Linux, ensure Settings > Displays > "Scale for Menu and Title bars:" is set to 1
 
 1. Launch the terminal and run the following commands:
 ```
