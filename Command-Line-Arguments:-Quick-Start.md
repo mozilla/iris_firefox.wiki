@@ -1,0 +1,111 @@
+The full range of command-line arguments for Iris is contained in `parse_args.py`, but this is a quick start if you don't feel like reading that file. These are listed from most to least important.
+
+
+***
+
+
+### The most frequently used arguments:
+
+**-t Tests to run**
+
+One or more tests, separated by commas, no spaces. The .py suffix is not necessary.
+
+`iris -t tabs,clear_history,default_zoom_level`
+
+
+
+**-d Test directories to run**
+
+One or more tests, separated by commas, no spaces. 
+
+`iris -d awesomebar,unit_tests`
+
+
+**-f Branch of Firefox to run**
+
+`iris -f nightly`
+
+This defaults to 'release' but can also be 'beta', 'nightly', or 'esr'. Or, you can skip the downloading process and just run Iris with your local build by using 'local'. You can also provide a local file path to a package or build directory to test a local build.
+
+**-i Debug level**
+
+`iris -i DEBUG`
+
+Controls the verbosity of logging output. Parameters are 'CRITICAL', 'ERROR', 'WARNING', 'INFO', 'DEBUG'. The default is 'INFO', but choosing 'DEBUG' will helpful generate debug images as well.
+
+
+### Less frequently used:
+
+
+**-c Clean**
+
+When used, delete all old runs on disk.
+
+`iris -c`
+
+
+**-l Locale**
+
+Download build from list of supported locales, currently:
+'en-US', 'zh-CN', 'es-ES', 'de', 'fr', 'ru', 'ar', 'ko', 'pt-PT', 'vi', 'pl', 'tr', 'ro', 'ja' (Mac:'ja-JP-mac')
+
+`iris -l ro`
+
+
+**-m Mouse speed**
+
+Number of seconds to allow between mouse move operations. Defaults to 0.5. More time will help debug a test but can add artificial errors if a pattern search time has been exceeded.
+
+`iris -m 1.0`
+
+**-b Highlight**
+
+Turn on real-time pattern, region, and location highlighting on screen. Helpful to debug a test, but can add artificial errors if a pattern search time has been exceeded because of drawing operations.
+
+`iris -b`
+
+**-s Save profile**
+
+Save all profiles used during run to disk. Use only when disk space is not an issue.
+
+`iris -s`
+
+**-r TestRail**
+
+**-e Email results**
+
+Turn on reporting to TestRail, and email results
+
+`iris -r -e`
+
+**-o Override**
+
+Run all tests, even if disabled
+
+`iris -o`
+
+**-p Port**
+
+Port to use for local web server. Defaults to 2000, override if this is a problem for your local Iris use.
+
+`iris -p 2001`
+
+
+***
+
+### For special use only. Do not use unless you know what you are doing:
+
+**-g Debug image locations**
+
+Debugging feature used to find misplaced patterns in project. Will go away.
+
+**-w Working directory**
+
+Change working directory of project. Support for this may go away.
+
+**-z Resize all images**
+
+Downsizes all high-resolution images in project to normal resolution. Experimental feature, do not use.
+
+
+
