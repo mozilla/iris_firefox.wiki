@@ -72,11 +72,13 @@ Save all profiles used during run to disk. Use only when disk space is not an is
 
 **-r TestRail**
 
+Turn on reporting to TestRail
+
+`iris -r`
+
 **-e Email results**
 
-Turn on reporting to TestRail, and email results
-
-`iris -r -e`
+Send summary of results to an email address provided in config file
 
 **-o Override**
 
