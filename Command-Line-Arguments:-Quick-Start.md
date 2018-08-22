@@ -20,6 +20,11 @@ One or more tests, separated by commas, no spaces.
 
 `iris -d awesomebar,unit_tests`
 
+**-x Tests or directories to exclude**
+
+One or more tests/directories, separated by commas, to exclude from the run. 
+
+`iris -d unit_tests -x mouse_events`
 
 **-f Branch of Firefox to run**
 
