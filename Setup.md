@@ -1,6 +1,6 @@
 ## System requirements
 
-* Supports Mac, Windows and Ubuntu Linux.
+* Supports Mac, Windows 10 and Ubuntu Linux 16.04.
 * All instructions assume that Git is already installed.
 
 ## Mac instructions:
@@ -13,15 +13,15 @@ cd iris
 2. Run the Mac bootstrap script.
 ```
 cd ~/iris
-./bootstrap/osx_bootstrap.sh
+./bootstrap/bootstrap.sh
 ```
 3. **Restart** your Mac in order for certain libraries to be recognized.
 4. In Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
-5. Run the test suite.
+5. Launch Iris.
 ```
-virtualenv .
-source bin/activate
-pip install -e .
+cd ~/iris
+pipenv install
+pipenv shell
 iris
 ````
 
@@ -38,12 +38,11 @@ C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Tesseract-OCR;C:\Program 
 5. You will likely need to restart your computer for the changes to take effect.
 6. Lastly, launch the terminal and run the following commands:
 ```
-pip install virtualenv
 git clone https://github.com/mozilla/iris
 cd iris
-virtualenv .
-Scripts\activate
-pip install -e .
+bootstrap/bootstrap.sh
+pipenv install
+pipenv shell
 iris
 ```
 
@@ -55,17 +54,13 @@ Note: on Ubuntu Linux, ensure Settings > Displays > "Scale for Menu and Title ba
 cd ~
 git clone https://github.com/mozilla/iris
 cd iris
-cd bootstrap
-./linux_bootstrap.sh
+./bootstrap/bootstrap.sh
 ```
 Note: This will take around 10 minutes to download, compile, and install dependencies.
 
-2. Run the following commands:
+2. Run the following commands to complete installation and launch Iris:
 ```
-cd ~/iris
-virtualenv .
-source bin/activate
-pip install xlib
-pip install -e .
+pipenv install
+pipenv shell
 iris
 ```
