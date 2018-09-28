@@ -40,7 +40,7 @@ C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Tesseract-OCR;C:\Program 
 ```
 git clone https://github.com/mozilla/iris
 cd iris
-bootstrap/bootstrap.sh
+sh bootstrap\bootstrap.sh
 pipenv install
 pipenv shell
 iris
