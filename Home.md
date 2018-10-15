@@ -1,6 +1,6 @@
 # Welcome to Iris!
 
-Iris is a new test suite for Firefox that hopes to solve some common problems related to automated testing. What makes it different from other test suites is that it primarily uses on-screen bitmap detection as its central logic, with the ability to drive mouse and keyboard to simulate a Firefox user. 
+Iris is a new test suite for Firefox that hopes to solve some common problems related to automated testing. What makes it different from other Firefox test suites is that it uses on-screen bitmap detection as its central logic, with the ability to drive mouse and keyboard to simulate a Firefox user. 
 
 Some basic principles of Iris:
 
