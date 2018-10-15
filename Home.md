@@ -4,9 +4,15 @@ Iris is a new test suite for Firefox that hopes to solve some common problems re
 
 Some basic principles of Iris:
 
-* **Rapid test case development**. Automate most things in Firefox quickly.
-* **Simple test cases**. Minimal amounts of code needed to get started. No knowledge of underlying Firefox code required.
-* **If a user can do it, so can your test case.** Iris is robust enough to handle complex user interactions, and can adapt as Firefox grows. 
+* **Fast.**
+  * Rapid test case development.
+  * Automates most things in Firefox quickly.
+* **Simple.** 
+  * Minimal amounts of code needed to get started. 
+  * No knowledge of underlying Firefox code required.
+* **Flexible.** 
+  * Handles complex user interactions
+  * Adapts as Firefox grows. 
 
 This project - built in Python - was heavily inspired by [Sikuli](http://sikulix.com/) and its API. If you've never heard of Sikuli before, it is highly recommended that you view their demos, download their tools, and experiment with it. The concepts learned from Sikuli - and even large parts of their core API - are present in Iris.
 
