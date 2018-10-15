@@ -1,4 +1,4 @@
-# Welcome to Iris! 
+# Welcome to Iris!
 
 Iris is a new test suite for Firefox that hopes to solve some common problems related to automated testing. What makes it different from other test suites is that it primarily uses on-screen bitmap detection as its central logic, with the ability to drive mouse and keyboard to simulate a Firefox user. 
 
@@ -20,4 +20,4 @@ If you are interested in helping with Iris, great! There are three areas of cont
 
 3. **Core.** This is the base API, test runner, and other code that forms the underlying functionality of Iris. This requires knowledge of the above two items and Python itself.
 
-Contact us via [IRC](https://kiwiirc.com/client/irc.mozilla.org:6697/iris) if you'd like to get involved.
+Contact us via [IRC](https://kiwiirc.com/client/irc.mozilla.org:6697/iris) if you'd like to get involved.   👀
