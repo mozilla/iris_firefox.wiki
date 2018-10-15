@@ -1,4 +1,4 @@
-[Home](https://github.com/mozilla/iris/wiki)<hr>
+[Home](https://github.com/mozilla/iris/wiki)
 [Code review guidelines](https://github.com/mozilla/iris/wiki/Code-review-guidelines)<hr>
 [Command Line Arguments: Quick Start](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start)<hr>
 [Iris Git workflow](https://github.com/mozilla/iris/wiki/Iris-Git-workflow)<hr>
