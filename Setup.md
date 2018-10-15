@@ -1,7 +1,11 @@
 ## System requirements
 
-* Supports Mac, Windows 10 and Ubuntu Linux 16.04.
+* Supports Mac, Windows 7/10 and Ubuntu Linux 16.04. 
+     - All others are untested, and while they may work, they are not currently supported unless stated here.
 * All instructions assume that Git is already installed.
+* **Important:** when running Iris, make sure that no Firefox instances are open or visible, as these will interfere with Iris itself. Also, keep in mind that when Iris is running, it will be commanding all user input, so don't run it while you are actively working on something else.
+
+<hr>
 
 ## Mac instructions:
 
@@ -24,6 +28,7 @@ pipenv install
 pipenv shell
 iris
 ````
+<hr>
 
 
 ## Windows instructions:
@@ -45,6 +50,7 @@ pipenv install
 pipenv shell
 iris
 ```
+<hr>
 
 ## Ubuntu Linux instructions:
 Note: on Ubuntu Linux, ensure Settings > Displays > "Scale for Menu and Title bars:" is set to 1
@@ -64,3 +70,14 @@ pipenv install
 pipenv shell
 iris
 ```
+<hr>
+
+## Optional: Install Sikuli
+
+If you have never used Sikuli, it is highly encouraged to visit their [site](http://www.sikulix.com/), download their tools, and experiment, as the concepts that Sikuli uses have greatly inspired Iris and will help in learning.
+
+<hr>
+
+## Optional: PyCharm IDE
+
+You can use any IDE that you are comfortable with, but we recommend [PyCharm](https://www.jetbrains.com/pycharm/). 
