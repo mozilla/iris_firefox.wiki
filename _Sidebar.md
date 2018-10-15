@@ -1,3 +1,5 @@
+**FAQ**<br>
+
 **Installation**<br>
 * [Setup](https://github.com/mozilla/iris/wiki/Setup)
 * Debugging a failed Iris install
