@@ -2,7 +2,7 @@
 
 **Installation**<br>
 * [Setup](https://github.com/mozilla/iris/wiki/Setup)
-* Debugging a failed Iris install
+* Troubleshooting and debugging
 
 **Running Iris**
 * Control center
