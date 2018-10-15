@@ -11,7 +11,7 @@ Some basic principles of Iris:
   * Minimal amounts of code needed to get started. 
   * No knowledge of underlying Firefox code required.
 * **Flexible.** 
-  * Handles complex user interactions
+  * Handles complex user interactions.
   * Adapts as Firefox grows. 
 
 This project - built in Python - was heavily inspired by [Sikuli](http://sikulix.com/) and its API. If you've never heard of Sikuli before, it is highly recommended that you view their demos, download their tools, and experiment with it. The concepts learned from Sikuli - and even large parts of their core API - are present in Iris.
