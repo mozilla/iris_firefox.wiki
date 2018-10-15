@@ -1,8 +1,23 @@
-[Home](https://github.com/mozilla/iris/wiki)<br>
-[Code review guidelines](https://github.com/mozilla/iris/wiki/Code-review-guidelines)<br>
-[Command Line Arguments: Quick Start](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start)<br>
-[Iris Git workflow](https://github.com/mozilla/iris/wiki/Iris-Git-workflow)<br>
-[OCR issues](https://github.com/mozilla/iris/wiki/OCR-issues)<br>
-[Setup](https://github.com/mozilla/iris/wiki/Setup)<br>
-[The Revision Process](https://github.com/mozilla/iris/wiki/The-Revision-Process)<br>
-[Using external assets in an Iris test case](https://github.com/mozilla/iris/wiki/Using-external-assets-in-an-Iris-test-case)<br>
+[Welcome!](https://github.com/mozilla/iris/wiki)<hr>
+
+**Installation**<br>
+* [Setup](https://github.com/mozilla/iris/wiki/Setup)
+* Debugging a failed Iris install
+
+**Running Iris**
+* Control center
+* [Runtime argument list](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start)
+* How to run update tests
+
+**Creating your first test**
+* Choosing a test
+* Developer requirements
+* Creating images and Patterns (capture, tools, format, location)
+* Iris APIs
+* Code style guide
+
+**Iris Team Workflow**
+* Code submission guidelines
+* The revision process 
+* Communicating with the Iris team
+* Merge process and Sheriff process
