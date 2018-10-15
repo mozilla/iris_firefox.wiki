@@ -1,5 +1,3 @@
-[Welcome!](https://github.com/mozilla/iris/wiki)<hr>
-
 **Installation**<br>
 * [Setup](https://github.com/mozilla/iris/wiki/Setup)
 * Debugging a failed Iris install
