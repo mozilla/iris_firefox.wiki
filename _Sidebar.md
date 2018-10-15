@@ -1,4 +1,4 @@
-**FAQ**<br>
+**[FAQ](https://github.com/mozilla/iris/wiki/FAQ)**<br>
 
 **Installation**<br>
 * [Setup](https://github.com/mozilla/iris/wiki/Setup)
