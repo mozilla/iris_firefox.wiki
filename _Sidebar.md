@@ -7,7 +7,7 @@
 **Running Iris**
 * [Using the Control Center](https://github.com/mozilla/iris/wiki/Control-Center)
 * [Runtime argument list](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start)
-* How to run update tests
+* [How to run update tests](https://github.com/mozilla/iris/wiki/Update-Tests)
 
 **Contributing to Iris**
 * Creating a test
