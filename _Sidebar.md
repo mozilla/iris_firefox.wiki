@@ -1,3 +1,5 @@
+**[Home](https://github.com/mozilla/iris/wiki)**
+
 **[FAQ](https://github.com/mozilla/iris/wiki/FAQ)**<br>
 
 **Installation**<br>
