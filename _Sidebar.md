@@ -12,7 +12,7 @@
 * [How to run update tests](https://github.com/mozilla/iris/wiki/Update-Tests)
 
 **Contributing to Iris**
-* [Overview](https://github.com/mozilla/iris/wiki/Contributions) 
+* [Contributors](https://github.com/mozilla/iris/wiki/Contributions) 
 * Creating a test
 * Developer requirements
 * Creating images and Patterns (capture, tools, format, location)
