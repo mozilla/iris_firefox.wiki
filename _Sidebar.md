@@ -9,8 +9,8 @@
 * [Runtime argument list](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start)
 * How to run update tests
 
-**Creating your first test**
-* Choosing a test
+**Contributing to Iris**
+* Creating a test
 * Developer requirements
 * Creating images and Patterns (capture, tools, format, location)
 * Iris APIs
