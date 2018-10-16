@@ -8,20 +8,20 @@
 <hr>
 
 ## Mac instructions:
-
-1. Clone the Iris repo.
+1. Install [Firefox](https://www.mozilla.org/en-US/firefox/new/) if you don't already have it.
+2. Clone the Iris repo.
 ```
 git clone https://github.com/mozilla/iris
 cd iris
 ```
-2. Run the Mac bootstrap script.
+3. Run the Mac bootstrap script.
 ```
 cd ~/iris
 ./bootstrap/bootstrap.sh
 ```
-3. **Restart** your Mac in order for certain libraries to be recognized.
-4. In Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
-5. Launch Iris.
+4. **Restart** your Mac in order for certain libraries to be recognized.
+5. In Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
+6. Launch Iris.
 ```
 cd ~/iris
 pipenv install
@@ -33,11 +33,10 @@ iris
 
 ## Windows 7 / Windows 10 instructions:
 
-Note: Windows 7 users need to have [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595) installed, and not an older version. Install before continuing.
-
-1. Make sure you have Firefox installed, with en-US locale.
-2. Launch the terminal.
-3. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
+1. (Windows 7 only) Install [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595). The default version of Powershell on Windows 7 is likely not supported.
+2. Install [Firefox](https://www.mozilla.org/en-US/firefox/new/) if you don't already have it.
+3. Launch the terminal.
+4. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
 
 ```
 git clone https://github.com/mozilla/iris
@@ -45,14 +44,14 @@ cd iris
 bootstrap\bootstrap.sh
 ```
 
-4. Install project requirements and activate the virtualenv.
+5. Install project requirements and activate the virtualenv.
 
 ```
 pipenv install
 pipenv shell
 ```
 
-5. Run Iris.
+6. Run Iris.
 
 ```
 iris
@@ -61,9 +60,9 @@ iris
 <hr>
 
 ## Ubuntu Linux instructions:
-Note: on Ubuntu Linux, ensure Settings > Displays > "Scale for Menu and Title bars:" is set to 1
 
-1. Launch the terminal and run the following commands.
+1. Open Settings > Displays > "Scale for Menu and Title bars:" and verify that it is set to 1.
+2. Launch the terminal and run the following commands.
 ```
 cd ~
 git clone https://github.com/mozilla/iris
@@ -72,7 +71,7 @@ cd iris
 ```
 Note: This will take around 10 minutes to download, compile, and install dependencies.
 
-2. Run the following commands to complete installation and launch Iris.
+3. Run the following commands to complete installation and launch Iris.
 ```
 pipenv install
 pipenv shell
