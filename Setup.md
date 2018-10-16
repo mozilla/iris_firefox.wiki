@@ -33,6 +33,8 @@ iris
 
 ## Windows instructions:
 
+Note: these instructions are outdated and will be rewritten shortly. Ignore steps 1-3. Also, make sure that you have a local copy of Firefox installed.
+
 1. Install Python 2.7
 2. Download and install [Tesseract](https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-setup-3.05.01.exe).
 3. Download and install [7Zip](http://www.7-zip.org/download.html). 
