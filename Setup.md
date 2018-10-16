@@ -33,31 +33,35 @@ iris
 
 ## Windows instructions:
 
-Note: these instructions are outdated and will be rewritten shortly. Ignore steps 1-3. Also, make sure that you have a local copy of Firefox installed.
+1. Make sure you have Firefox installed.
+2. Launch the terminal.
+3. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
 
-1. Install Python 2.7
-2. Download and install [Tesseract](https://digi.bib.uni-mannheim.de/tesseract/tesseract-ocr-setup-3.05.01.exe).
-3. Download and install [7Zip](http://www.7-zip.org/download.html). 
-4. Add the following paths to your system environment variable for PATH:
-```
-C:\Python27;C:\Python27\Scripts;C:\Program Files (x86)\Tesseract-OCR;C:\Program Files\7-Zip
-```
-5. You will likely need to restart your computer for the changes to take effect.
-6. Lastly, launch the terminal and run the following commands:
 ```
 git clone https://github.com/mozilla/iris
 cd iris
 bootstrap\bootstrap.sh
+```
+
+4. Install project requirements and activate the virtualenv.
+
+```
 pipenv install
 pipenv shell
+```
+
+5. Run Iris.
+
+```
 iris
 ```
+
 <hr>
 
 ## Ubuntu Linux instructions:
 Note: on Ubuntu Linux, ensure Settings > Displays > "Scale for Menu and Title bars:" is set to 1
 
-1. Launch the terminal and run the following commands:
+1. Launch the terminal and run the following commands.
 ```
 cd ~
 git clone https://github.com/mozilla/iris
@@ -66,7 +70,7 @@ cd iris
 ```
 Note: This will take around 10 minutes to download, compile, and install dependencies.
 
-2. Run the following commands to complete installation and launch Iris:
+2. Run the following commands to complete installation and launch Iris.
 ```
 pipenv install
 pipenv shell
