@@ -22,12 +22,4 @@ This project - built in Python - was inspired by [Sikuli](http://sikulix.com/) a
 
 Like Sikuli, Iris aims to appeal to novice Python programmers, as well as anyone else who wishes to make it better. 
 
-If you are interested in helping with Iris, great! There are three areas of contributions that would help us.
-
-1. **Test cases.** We have a large list of previously manual test cases that we'd like to rewrite as Iris test cases. This is the best way for a new contributor to get an introduction to Iris.
-
-2. **Helper functions.** These are APIs that encapsulate more complex Firefox tasks into simple commands. They can be used by test cases so that they can focus on more specific tasks. This requires a knowledge of Iris test case writing as well as some work on Iris' core Python features.
-
-3. **Core.** This is the base API, test runner, and other code that forms the underlying functionality of Iris. This requires knowledge of the above two items and Python itself.
-
-Contact us via [IRC](https://kiwiirc.com/client/irc.mozilla.org:6697/iris) if you'd like to get involved.   👀
+If you are interested in helping with Iris, great! See our [contributor page](https://github.com/mozilla/iris/wiki/Contributions) for more information.
