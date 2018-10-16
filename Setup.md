@@ -31,9 +31,11 @@ iris
 <hr>
 
 
-## Windows instructions:
+## Windows 7 / Windows 10 instructions:
 
-1. Make sure you have Firefox installed.
+Note: Windows 7 users need to have [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595) installed, and not an older version. Install before continuing.
+
+1. Make sure you have Firefox installed, with en-US locale.
 2. Launch the terminal.
 3. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
 
