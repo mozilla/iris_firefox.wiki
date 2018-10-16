@@ -1,5 +1,7 @@
 # Welcome to Iris!
 
+**Note:** This project is scheduled to be released to the public in November, 2018. As such, the code and documentation is incomplete and in places incorrect. Please have patience while we improve this wiki. For any questions, feel free to contact us via [IRC](https://kiwiirc.com/client/irc.mozilla.org:6697/iris).
+
 Iris is a new test suite for Firefox that hopes to solve some common problems related to automated testing. What makes it different from other Firefox test suites is that it uses on-screen bitmap detection as its central logic, with the ability to drive mouse and keyboard to simulate a Firefox user. 
 
 Some basic principles of Iris:
