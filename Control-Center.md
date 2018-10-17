@@ -18,7 +18,13 @@ Note: The trash can icon, used to denote the delete functionality, removes the r
 4. The table can be sorted using the column headers. The default sort is newest run to oldest.
 5. Clicking on either the run ID link or the eye icon in its row will open a new page, the run page.
 6. The run page is divided into two main sections - **metadata** and **tests**. 
-   * Metadata is a list of properties and values that describe the environment of the test run, including the browser, Git repo, runtime flags, and other identifying data. 
-   * Tests are listed in their own section below, in the order that they were executed. Clicking on a package name expands all tests present in that package, and further expansion of test names reveal more data about each executed test.<br><br>Each test displays its own data, including description, Firefox parameters, profile, and length of time to execute. In addition, you can view all associated debug images generated while the test was run, to recreate a visual timeline of its image detection logic. This is very useful for debugging a failed test, to inspect image detection as well as to view screen captures for any details that could have bearing on the test.
+   * **Metadata** is a list of properties and values that describe the environment of the test run, including the browser, Git repo, runtime flags, and other identifying data. 
+   * **Tests** are listed in their own section below, in the order that they were executed. Clicking on a package name expands all tests present in that package, and further expansion of test names reveal more data about each executed test.<br><br>Each test displays its own data, including description, Firefox parameters, profile, and length of time to execute. In addition, you can view all associated debug images generated while the test was run, to recreate a visual timeline of its image detection logic. This is very useful for debugging a failed test, to inspect image detection as well as to view screen captures for any details that could have bearing on the test.
 
 **To launch a new run:**
+1. On the initial index page, view the test package list.
+2. Click on packages or tests included within to add to the run.
+3. Select a build and locale of Firefox, or leave the defaults.
+4. (Optional) You can also enable other runtime features using the additional controls on the page. Documentation on this section is TBD.
+5. When you have chosen your desired test set and build, click the "Go" button.
+   * If you instead wish to exit without running tests, click the "Cancel" button.
