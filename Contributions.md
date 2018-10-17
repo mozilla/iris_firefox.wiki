@@ -6,7 +6,7 @@ Interested in helping with Iris? Great! We have lots of things to do.
 First, what are you interested in?
 
 * **Writing test cases.**
-  * We have a large repository of previously manual test cases that we'd like to rewrite as automated Iris test cases. This is the best way for a new contributor to get an introduction to Iris. This is also an ideal task for a Python beginner and needs a real-world project to learn from.
+  * We have a large repository of previously manual test cases that we'd like to rewrite as automated Iris test cases. This is the best way for a new contributor to get an introduction to Iris. This is also an ideal task for a Python beginner who needs a real-world project to learn from.
 
 * **Getting deeper into Iris and Firefox.**
   * We could use help writing "helper functions." These are APIs that encapsulate more complex Firefox tasks into simple commands. They can be used by test cases so that test case authors can focus on more specific tasks. This requires a knowledge of Iris test case writing as well as some work on Iris' core Python features.
