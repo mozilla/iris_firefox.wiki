@@ -44,7 +44,7 @@ Controls the verbosity of logging output. Parameters are 'CRITICAL', 'ERROR', 'W
 
 **-c Clean**
 
-When used, delete all old runs on disk.
+When used, delete all old runs and cached builds on disk.
 
 `iris -c`
 
@@ -52,7 +52,7 @@ When used, delete all old runs on disk.
 **-l Locale**
 
 Download build from list of supported locales, currently:
-'en-US', 'zh-CN', 'es-ES', 'de', 'fr', 'ru', 'ar', 'ko', 'pt-PT', 'vi', 'pl', 'tr', 'ro', 'ja' (Mac:'ja-JP-mac')
+'en-US', 'zh-CN', 'es-ES', 'de', 'fr', 'ru', 'ar', 'ko', 'pt-PT', 'vi', 'pl', 'tr', 'ro', 'ja'
 
 `iris -l ro`
 
@@ -63,9 +63,9 @@ Number of seconds to allow between mouse move operations. Defaults to 0.5. More 
 
 `iris -m 1.0`
 
-**-b Highlight**
+**-b Spotlight**
 
-Turn on real-time pattern, region, and location highlighting on screen. Helpful to debug a test, but can add artificial errors if a pattern search time has been exceeded because of drawing operations.
+Turn on real-time pattern, region, and location spotlighting on screen. Helpful to debug a test, but can add artificial errors if a pattern search time has been exceeded because of drawing operations.
 
 `iris -b`
 
@@ -77,17 +77,17 @@ Save all profiles used during run to disk. Use only when disk space is not an is
 
 **-r TestRail**
 
-Turn on reporting to TestRail
+Turn on reporting to TestRail, with credentials provided in config file.
 
 `iris -r`
 
 **-e Email results**
 
-Send summary of results to an email address provided in config file
+Send summary of results to an email address, using credentials provided in config file.
 
 **-o Override**
 
-Run all tests, even if disabled
+Run tests, even if disabled.
 
 `iris -o`
 
