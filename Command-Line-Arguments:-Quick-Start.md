@@ -16,7 +16,7 @@ One or more tests, separated by commas, no spaces. The .py suffix is not necessa
 
 **-d Test directories to run**
 
-One or more tests, separated by commas, no spaces. 
+One or more package directories, separated by commas, no spaces. 
 
 `iris -d awesomebar,unit_tests`
 
@@ -30,13 +30,13 @@ One or more tests/directories, separated by commas, to exclude from the run.
 
 `iris -f nightly`
 
-This defaults to 'release' but can also be 'beta', 'nightly', or 'esr'. Or, you can skip the downloading process and just run Iris with your local build by using 'local'. You can also provide a local file path to a package or build directory to test a local build.
+This defaults to 'beta' but can also be 'release', 'nightly', or 'esr'. Or, you can skip the downloading process and just run Iris with your local build by using 'local'. You can also provide a local file path to a package or build directory to test a local build.
 
 **-i Debug level**
 
 `iris -i DEBUG`
 
-Controls the verbosity of logging output. Parameters are 'CRITICAL', 'ERROR', 'WARNING', 'INFO', 'DEBUG'. The default is 'INFO', but choosing 'DEBUG' will helpful generate debug images as well.
+Controls the verbosity of logging output. Parameters are 'CRITICAL', 'ERROR', 'WARNING', 'INFO', 'DEBUG'. The default is 'INFO', but choosing 'DEBUG' will generate much more information.
 
 
 ### Less frequently used:
