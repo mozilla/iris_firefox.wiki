@@ -4,7 +4,7 @@
 
 A: This is a term we use to describe a tool that interacts with its test subject via on-screen visual cues - i.e. bitmap pattern matching. This mechanism drives logic, is used to make decisions, and guides test flow. This contrasts with other test suites which are API-driven and rely on tight synchronization with the software itself, in this case Firefox. Iris knows nothing about Firefox's underlying code and APIs. It only manipulates it in the ways that a typical Firefox user would.
 
-**Q: Does Iris have a CI environment?**<br>
+**Q: Does Iris have a CI test environment?**<br>
 
 A: Currently, no. Because Iris uses a virtual screen and keyboard, this has proven to be a challenge with virtualized environments. We are actively working towards solving this problem, but we do not currently have a solution in place.
 
