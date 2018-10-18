@@ -32,6 +32,13 @@ One or more tests/directories, separated by commas, to exclude from the run.
 
 This defaults to 'beta' but can also be 'release', 'nightly', or 'esr'. Or, you can skip the downloading process and just run Iris with your local build by using 'local'. You can also provide a local file path to a package or build directory to test a local build.
 
+**-l Locale**
+
+Download build from list of supported locales, currently:
+'en-US', 'zh-CN', 'es-ES', 'de', 'fr', 'ru', 'ar', 'ko', 'pt-PT', 'vi', 'pl', 'tr', 'ro', 'ja'
+
+`iris -l ro`
+
 **-i Debug level**
 
 `iris -i DEBUG`
@@ -47,15 +54,6 @@ Controls the verbosity of logging output. Parameters are 'CRITICAL', 'ERROR', 'W
 When used, delete all old runs and cached builds on disk.
 
 `iris -c`
-
-
-**-l Locale**
-
-Download build from list of supported locales, currently:
-'en-US', 'zh-CN', 'es-ES', 'de', 'fr', 'ru', 'ar', 'ko', 'pt-PT', 'vi', 'pl', 'tr', 'ro', 'ja'
-
-`iris -l ro`
-
 
 **-m Mouse speed**
 
