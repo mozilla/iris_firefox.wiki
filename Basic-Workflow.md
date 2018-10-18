@@ -26,4 +26,4 @@ For all use cases below, follow the instructions in the [setup](https://github.c
 
 **Iris and virtualized environments**
    * Iris may be used in a desktop virtual machine, such as VMware or VirtualBox. However, due to various issues with screen resolution, video drivers, key handling, and font sizes, the behavior can be unpredictable. It is not recommended for this reason. However, we are exploring solutions, and when we establish a standard configuration, we will provide details.
-   * Iris is not currently able to be used in other types of virtualized environments, such as Docker images or some CI systems, due to issues with virtual screens and keyboards. If you are able to make this work, please get in touch and share your success story.
+   * Iris is not currently able to be used in other types of virtualized environments, such as Docker images or some CI systems, due to issues with virtual screens and keyboards. If you are able to make this work, please [get in touch](https://github.com/mozilla/iris/wiki/Contributions) and share your success story.
