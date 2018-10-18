@@ -19,6 +19,7 @@ First, what are you interested in?
 
 * **System and Python work.**
   * We currently support Mac, Windows 7/10, and Ubuntu Linux 16.04. If you think we can add more configs to that list, help us make it happen.
+  * Iris has issues running in a CI environment due to virtualized keyboard and screen. If you feel you can help solve this problem, we'd like to hear from you.
   * Our project is evolving and could be improved by Python enthusiasts. If you see parts of the project that could use attention, please get in touch and we will put you to work.
 
 
