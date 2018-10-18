@@ -15,8 +15,8 @@ The Control Center is a web-driven interface that launches by default upon invok
    * _Note: If you use any other combination of runtime flags, the Control Center is not launched. In this case, it is assumed that the user does not require a visual interface and prefers to work with command-line arguments._
 2. The topmost element on the opening page is the runs table. If this is the first time you have run Iris, it will be empty. 
 3. With each run, this table will be populated with an item identified by its run ID, equal to the timestamp when it was triggered. Basic information, such as number of tests run, failures, build channel and locale are displayed. In addition, visual icons on the right allow one to either view the test run's page or delete the run. 
-Note: The trash can icon, used to denote the delete functionality, removes the run's data from the disk. This action cannot be undone.
-   *_ Note: A run that indicates number of tests as * is a run that was interrupted before completion. It is an invalid run._
+   * The trash can icon, used to denote the delete functionality, removes the run's data from the disk. This action cannot be undone.
+   * A run that indicates number of tests as `*` is a run that was interrupted before completion. It is an invalid run.
 4. The table can be sorted using the column headers. The default sort is newest run to oldest.
 5. Clicking on either the run ID link or the eye icon in its row will open a new page, the run page.
 6. The run page is divided into two main sections - **metadata** and **tests**. 
