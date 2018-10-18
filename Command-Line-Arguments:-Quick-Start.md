@@ -63,6 +63,12 @@ Number of seconds to allow between mouse move operations. Defaults to 0.5. More 
 
 `iris -m 1.0`
 
+**-n No check for key lock**
+
+Turns off the default check for toggled keys on the keyboard. Iris tests may not function correctly when users have certain keys toggled, but for reasons of speed or compatibility, this check can be disabled.
+
+`iris -n`
+
 **-b Spotlight**
 
 Turn on real-time pattern, region, and location spotlighting on screen. Helpful to debug a test, but can add artificial errors if a pattern search time has been exceeded because of drawing operations.
