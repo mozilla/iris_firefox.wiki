@@ -9,6 +9,7 @@ The Control Center is a web-driven interface that launches by default upon invok
    * Desired characteristics of the test build, such as channel and locale, can be chosen, as well other runtime parameters. 
 
 <hr>
+
 **To view past runs:**
 1. Launch the Control Center by simply typing `iris` in the console. The feature is enabled when Iris is invoked, either with no parameters, or with the `-k` flag. 
    * _Note: If you use any other combination of runtime flags, the Control Center is not launched. In this case, it is assumed that the user does not require a visual interface and prefers to work with command-line arguments._
@@ -23,6 +24,7 @@ Note: The trash can icon, used to denote the delete functionality, removes the r
    * **Tests** are listed in their own section below, in the order that they were executed. Clicking on a package name expands all tests present in that package, and further expansion of test names reveal more data about each executed test.<br><br>Each test displays its own data, including description, Firefox parameters, profile, and length of time to execute. In addition, you can view all associated debug images generated while the test was run, to recreate a visual timeline of its image detection logic. This is very useful for debugging a failed test, to inspect image detection as well as to view screen captures for any details that could have bearing on the test.
 
 <hr>
+
 **To launch a new run:**
 1. On the initial index page, view the test package list.
 2. Click on packages or tests included within to add to the run.
