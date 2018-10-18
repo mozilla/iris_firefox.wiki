@@ -13,7 +13,7 @@ iris [args]
 <hr>
 
 **Developing Iris**
-   * You can use the [Control Center](https://github.com/mozilla/iris/wiki/Control-Center) to launch and run Iris in a visual manner. This is done by default when invoking `iris`. 
+   * You can use the [Control Center](https://github.com/mozilla/iris/wiki/Control-Center) to configure Iris in a visual manner. This is done by default when invoking `iris`. 
    * You can use [command-line arguments](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start) for more low-level control over Iris. This will cause Iris to skip the Control Center and immediately run tests.
 
 <hr>
