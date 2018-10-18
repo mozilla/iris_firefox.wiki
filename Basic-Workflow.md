@@ -3,7 +3,12 @@ Iris can be invoked in several ways, depending on your workflow.
 **One important note:**
 <br>Running Iris on your primary machine can be very risky, as it takes over keyboard and mouse input while active. In addition, if Iris detects an open instance of Firefox on screen, this may interfere with core Iris logic and cause it to fail. If you develop or deploy Iris, be aware of this and close any active applications.
 
-For all use cases below, follow the instructions in the [setup](https://github.com/mozilla/iris/wiki/Setup) document to enable the virtualenv.
+For all use cases below, follow the instructions in the [setup](https://github.com/mozilla/iris/wiki/Setup) document to enable the virtualenv, i.e.: 
+```
+pipenv install
+pipenv shell
+iris [args]
+```
 
 <hr>
 
