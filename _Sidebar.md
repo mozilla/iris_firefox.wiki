@@ -14,7 +14,7 @@
 
 **Contributing to Iris**
 * [Contributors](https://github.com/mozilla/iris/wiki/Contributions) 
-* Creating a test
+* Creating a test case
 * Developer requirements
 * Creating images and Patterns (capture, tools, format, location)
 * Iris APIs
