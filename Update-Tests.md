@@ -1,10 +1,10 @@
 Firefox has the ability to auto-update itself. Iris has the ability to test this mechanism via two types of tests: **manual** and **background**.
 
-* The **manual update test** simulates the update process when a user visits the About Firefox menu, when an update is available.
+* The **manual update test** simulates the update process when a user visits the "About Firefox" menu, when an update is available.
 
 * The **background update test** simulates the process when an update is available upon launch of Firefox.
 
-The update tests are included in the Iris test repository, but are disabled by default due to their nature of changing the active test build. Therefore, running these tests requires specific configuration of Iris in two steps: editing the project's `config.ini` file, and passing in custom runtime parameters.
+The update tests are included in the Iris test repository, but are disabled by default to avoid interfering with other types of tests. Therefore, running them requires specific configuration of Iris in two steps: editing the project's `config.ini` file, and passing in custom runtime parameters.
 
 <hr>
 
