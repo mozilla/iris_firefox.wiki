@@ -1,6 +1,6 @@
 <body>
-<h2 class="groupheader">Documentation of keyboard_shortcuts.py functions</h2>
-<h2 class="memtitle">navigate_back()</h2>
+<h1 class="groupheader">Documentation of keyboard_shortcuts.py functions</h1>
+<h3 class="memtitle">navigate_back()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -16,7 +16,7 @@
 <pre class="fragment">Navigate back in browsing history one page visit.</pre> 
 </div>
 </div>
-<h2 class="memtitle">navigate_forward()</h2>
+<h3 class="memtitle">navigate_forward()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -32,7 +32,7 @@
 <pre class="fragment">Navigate forward in browsing history one page visit.</pre> 
 </div>
 </div>
-<h2 class="memtitle">navigate_home()</h2>
+<h3 class="memtitle">navigate_home()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -48,7 +48,7 @@
 <pre class="fragment">Navigate the browser to whatever is set as the Home page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_file_picker()</h2>
+<h3 class="memtitle">open_file_picker()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -64,7 +64,7 @@
 <pre class="fragment">Open the system file picker.</pre> 
 </div>
 </div>
-<h2 class="memtitle">select_location_bar()</h2>
+<h3 class="memtitle">select_location_bar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -80,7 +80,7 @@
 <pre class="fragment">Set focus to the location bar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">reload_page()</h2>
+<h3 class="memtitle">reload_page()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -96,7 +96,7 @@
 <pre class="fragment">Reload the current web page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">force_reload_page()</h2>
+<h3 class="memtitle">force_reload_page()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -112,7 +112,7 @@
 <pre class="fragment">Reload the current web page with cache override.</pre> 
 </div>
 </div>
-<h2 class="memtitle">stop_page_load()</h2>
+<h3 class="memtitle">stop_page_load()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -128,7 +128,7 @@
 <pre class="fragment">Stop the current in progress web page from loading.</pre> 
 </div>
 </div>
-<h2 class="memtitle">scroll_down()</h2>
+<h3 class="memtitle">scroll_down()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -144,7 +144,7 @@
 <pre class="fragment">Scroll down one increment (equivalent to 3 mousewheel steps).</pre> 
 </div>
 </div>
-<h2 class="memtitle">scroll_up()</h2>
+<h3 class="memtitle">scroll_up()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -160,7 +160,7 @@
 <pre class="fragment">Scroll up one increment (equivalent to 3 mousewheel steps).</pre> 
 </div>
 </div>
-<h2 class="memtitle">page_down()</h2>
+<h3 class="memtitle">page_down()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -176,7 +176,7 @@
 <pre class="fragment">Jump down one screen.</pre> 
 </div>
 </div>
-<h2 class="memtitle">page_up()</h2>
+<h3 class="memtitle">page_up()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -192,7 +192,7 @@
 <pre class="fragment">Jump up one screen.</pre> 
 </div>
 </div>
-<h2 class="memtitle">page_end()</h2>
+<h3 class="memtitle">page_end()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -208,7 +208,7 @@
 <pre class="fragment">Jump to the bottom of the page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">page_home()</h2>
+<h3 class="memtitle">page_home()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -224,7 +224,7 @@
 <pre class="fragment">Jump to the top of the page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">focus_next_item()</h2>
+<h3 class="memtitle">focus_next_item()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -240,7 +240,7 @@
 <pre class="fragment">Focus next actionable item.</pre> 
 </div>
 </div>
-<h2 class="memtitle">focus_previous_item()</h2>
+<h3 class="memtitle">focus_previous_item()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -256,7 +256,7 @@
 <pre class="fragment">Focus previous actionable item.</pre> 
 </div>
 </div>
-<h2 class="memtitle">next_frame()</h2>
+<h3 class="memtitle">next_frame()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -272,7 +272,7 @@
 <pre class="fragment">Move to the next frame (can be in content or in chrome).</pre> 
 </div>
 </div>
-<h2 class="memtitle">previous_frame()</h2>
+<h3 class="memtitle">previous_frame()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -288,7 +288,7 @@
 <pre class="fragment">Move to the previous frame (can be in content or in chrome).</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_print_page()</h2>
+<h3 class="memtitle">open_print_page()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -304,7 +304,7 @@
 <pre class="fragment">Open the Print dialog.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_save_page()</h2>
+<h3 class="memtitle">open_save_page()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -320,7 +320,7 @@
 <pre class="fragment">Open the Save dialog.</pre> 
 </div>
 </div>
-<h2 class="memtitle">zoom_in()</h2>
+<h3 class="memtitle">zoom_in()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -336,7 +336,7 @@
 <pre class="fragment">Zoom in one increment.</pre> 
 </div>
 </div>
-<h2 class="memtitle">zoom_out()</h2>
+<h3 class="memtitle">zoom_out()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -352,7 +352,7 @@
 <pre class="fragment">Zoom out one increment.</pre> 
 </div>
 </div>
-<h2 class="memtitle">restore_zoom()</h2>
+<h3 class="memtitle">restore_zoom()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -368,7 +368,7 @@
 <pre class="fragment">Restores zoom level to page default.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_copy()</h2>
+<h3 class="memtitle">edit_copy()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -384,7 +384,7 @@
 <pre class="fragment">Copy selection to clipboard.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_cut()</h2>
+<h3 class="memtitle">edit_cut()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -400,7 +400,7 @@
 <pre class="fragment">Cut selection to clipboard.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_delete()</h2>
+<h3 class="memtitle">edit_delete()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -419,7 +419,7 @@ If nothing is selected, delete previous character.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_paste()</h2>
+<h3 class="memtitle">edit_paste()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -435,7 +435,7 @@ If nothing is selected, delete previous character.
 <pre class="fragment">Paste contents of the clipboard to the focused text field.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_paste_plain()</h2>
+<h3 class="memtitle">edit_paste_plain()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -451,7 +451,7 @@ If nothing is selected, delete previous character.
 <pre class="fragment">Paste contents of the clipboard, as plain text, to the focused text field.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_redo()</h2>
+<h3 class="memtitle">edit_redo()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -467,7 +467,7 @@ If nothing is selected, delete previous character.
 <pre class="fragment">Redo the last operation of Undo.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_select_all()</h2>
+<h3 class="memtitle">edit_select_all()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -483,7 +483,7 @@ If nothing is selected, delete previous character.
 <pre class="fragment">Selects the entire contents of focused field or page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">edit_undo()</h2>
+<h3 class="memtitle">edit_undo()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -499,7 +499,7 @@ If nothing is selected, delete previous character.
 <pre class="fragment">Undoes the previous operation.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_find()</h2>
+<h3 class="memtitle">open_find()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -515,7 +515,7 @@ If nothing is selected, delete previous character.
 <pre class="fragment">Open the find toolbar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">find_next()</h2>
+<h3 class="memtitle">find_next()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -534,7 +534,7 @@ Find next (again) can also find the next occurrence of a term without opening th
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">find_previous()</h2>
+<h3 class="memtitle">find_previous()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -553,7 +553,7 @@ Find previous can also find the previous occurrence of a term without opening th
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">quick_find()</h2>
+<h3 class="memtitle">quick_find()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -569,7 +569,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Quick find opens simple find toolbar that remains active for only six seconds.</pre> 
 </div>
 </div>
-<h2 class="memtitle">quick_find_link()</h2>
+<h3 class="memtitle">quick_find_link()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -585,7 +585,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Quick find opens simple find link toolbar that remains active for only six seconds.</pre> 
 </div>
 </div>
-<h2 class="memtitle">close_find()</h2>
+<h3 class="memtitle">close_find()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -601,7 +601,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Close the regular find toolbar or quick find toolbar, if it has focus.</pre> 
 </div>
 </div>
-<h2 class="memtitle">select_search_bar()</h2>
+<h3 class="memtitle">select_search_bar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -617,7 +617,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">If the search bar is present, select the search bar, otherwise this selects the location bar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">change_search_next()</h2>
+<h3 class="memtitle">change_search_next()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -636,7 +636,7 @@ Find previous can also find the previous occurrence of a term without opening th
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">change_search_previous()</h2>
+<h3 class="memtitle">change_search_previous()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -655,7 +655,7 @@ Find previous can also find the previous occurrence of a term without opening th
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">open_search_manager()</h2>
+<h3 class="memtitle">open_search_manager()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -671,7 +671,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">If the search bar has focus, open the search engine manager.</pre> 
 </div>
 </div>
-<h2 class="memtitle">close_tab()</h2>
+<h3 class="memtitle">close_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -687,7 +687,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Close the currently focused tab (Except for app tabs).</pre> 
 </div>
 </div>
-<h2 class="memtitle">close_window()</h2>
+<h3 class="memtitle">close_window()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -703,7 +703,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Close the currently focused window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">force_close()</h2>
+<h3 class="memtitle">force_close()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -719,7 +719,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Move to the previous frame (can be in content or in chrome).</pre> 
 </div>
 </div>
-<h2 class="memtitle">change_window_view()</h2>
+<h3 class="memtitle">change_window_view()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -735,7 +735,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Change the focus on another window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">full_screen()</h2>
+<h3 class="memtitle">full_screen()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -751,7 +751,7 @@ Find previous can also find the previous occurrence of a term without opening th
 <pre class="fragment">Toggle full screen mode.</pre> 
 </div>
 </div>
-<h2 class="memtitle">maximize_window()</h2>
+<h3 class="memtitle">maximize_window()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -770,7 +770,7 @@ This is NOT Full Screen mode.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">minimize_window()</h2>
+<h3 class="memtitle">minimize_window()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -786,7 +786,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Minimize the browser window to the application launch bar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">new_tab()</h2>
+<h3 class="memtitle">new_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -802,7 +802,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Open a new browser tab.</pre> 
 </div>
 </div>
-<h2 class="memtitle">new_window()</h2>
+<h3 class="memtitle">new_window()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -818,7 +818,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Open a new browser window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">new_private_window()</h2>
+<h3 class="memtitle">new_private_window()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -834,7 +834,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Open a new private browser window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">next_tab()</h2>
+<h3 class="memtitle">next_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -850,7 +850,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Focus the next tab (one over to the right).</pre> 
 </div>
 </div>
-<h2 class="memtitle">previous_tab()</h2>
+<h3 class="memtitle">previous_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -866,7 +866,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Focus the previous tab (one over to the left).</pre> 
 </div>
 </div>
-<h2 class="memtitle">quit_firefox()</h2>
+<h3 class="memtitle">quit_firefox()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -882,7 +882,7 @@ This is NOT Full Screen mode.
 <pre class="fragment">Quit the browser.</pre> 
 </div>
 </div>
-<h2 class="memtitle">select_tab()</h2>
+<h3 class="memtitle">select_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -902,7 +902,7 @@ param:  num  is a string 1-8. example: '4'.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">select_last_tab()</h2>
+<h3 class="memtitle">select_last_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -918,7 +918,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Select the last tab.</pre> 
 </div>
 </div>
-<h2 class="memtitle">toggle_audio()</h2>
+<h3 class="memtitle">toggle_audio()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -934,7 +934,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Mute/Unmute audio.</pre> 
 </div>
 </div>
-<h2 class="memtitle">undo_close_tab()</h2>
+<h3 class="memtitle">undo_close_tab()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -950,7 +950,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Re-opens the previously closed tab.</pre> 
 </div>
 </div>
-<h2 class="memtitle">undo_close_window()</h2>
+<h3 class="memtitle">undo_close_window()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -966,7 +966,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Re-opens the previously closed browser window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">history_sidebar()</h2>
+<h3 class="memtitle">history_sidebar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -982,7 +982,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Toggle open/close the history sidebar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">clear_recent_history()</h2>
+<h3 class="memtitle">clear_recent_history()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -998,7 +998,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Open the Clear Recent History dialog.</pre> 
 </div>
 </div>
-<h2 class="memtitle">bookmark_all_tabs()</h2>
+<h3 class="memtitle">bookmark_all_tabs()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1014,7 +1014,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Open the Bookmark All Tabs dialog.</pre> 
 </div>
 </div>
-<h2 class="memtitle">bookmark_page()</h2>
+<h3 class="memtitle">bookmark_page()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1030,7 +1030,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Bookmark the current page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">bookmarks_sidebar()</h2>
+<h3 class="memtitle">bookmarks_sidebar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1047,7 +1047,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Toggle open/close the bookmarks sidebar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_library()</h2>
+<h3 class="memtitle">open_library()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1063,7 +1063,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Open the Library window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_addons()</h2>
+<h3 class="memtitle">open_addons()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1079,7 +1079,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Open the Add-ons Manager page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_downloads()</h2>
+<h3 class="memtitle">open_downloads()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1095,7 +1095,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Open the Downloads dialog.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_page_source()</h2>
+<h3 class="memtitle">open_page_source()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1111,7 +1111,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Open the current page's page source.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_web_console()</h2>
+<h3 class="memtitle">open_web_console()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1127,7 +1127,7 @@ param:  num  is a string 1-8. example: '4'.
 <pre class="fragment">Opens the Web Console.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_web_developer_menu()</h2>
+<h3 class="memtitle">open_web_developer_menu()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1144,7 +1144,7 @@ param:  num  is a string 1-8. example: '4'.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">open_browser_console()</h2>
+<h3 class="memtitle">open_browser_console()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1161,21 +1161,6 @@ param:  num  is a string 1-8. example: '4'.
 </pre> 
 </div>
 </div>
-<h2 class="groupheader">Variable Documentation</h2>
-<h2 class="memtitle">logger</h2>
 
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">iris.api.helpers.keyboard_shortcuts.logger = logging.getLogger(__name__)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-</div><!-- contents -->
-<!-- start footer part -->
 </body>
 </html>
