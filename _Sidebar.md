@@ -17,7 +17,7 @@
 * Creating a test case
 * Developer requirements
 * Creating images and Patterns (capture, tools, format, location)
-* Iris APIs
+* [Iris APIs](https://github.com/mozilla/iris/wiki/API-Docs)
 * Code style guide
 
 **Iris Team Workflow**
