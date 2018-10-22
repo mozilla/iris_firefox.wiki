@@ -30,7 +30,7 @@ Run the test `empty` even though it is disabled.
 
 * `iris -d unit_tests -o`
 
-Run all tests in package `unit_tests`, even ones that are disabled.
+Run all tests in package `unit_tests`, including ones that are disabled.
 
 <hr>
 
