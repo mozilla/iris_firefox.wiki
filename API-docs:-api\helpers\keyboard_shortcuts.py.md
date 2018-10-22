@@ -1,5 +1,5 @@
 <body>
-<h1 class="groupheader">Documentation of keyboard_shortcuts.py functions</h1>
+<h1 class="groupheader">keyboard_shortcuts.py functions</h1>
 <h3 class="memtitle">navigate_back()</h3>
 
 <div class="memitem">
