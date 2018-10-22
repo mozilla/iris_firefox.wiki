@@ -1,5 +1,5 @@
 <body>
-<h2 class="groupheader">Documentation of general.py Functions</h2>
+<h2 class="groupheader">Documentation of general.py functions</h2>
 <h2 class="memtitle">launch_firefox()</h2>
 
 <div class="memitem">
