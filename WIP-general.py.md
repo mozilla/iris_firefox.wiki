@@ -155,29 +155,6 @@
 </pre> 
 </div>
 </div>
-
-<h2 class="memtitle">confirm_firefox_quit()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">def iris.api.helpers.general.confirm_firefox_quit </td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname"><em>app</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<pre class="fragment">Waits for Firefox to quit by waiting for the home button to be vanished and for a possible crash report to be
-   closed.
-
-:param app: Instance of FirefoxApp class.
-:return: None.
-</pre> 
-</div>
-</div>
 <h2 class="memtitle">get_firefox_region()</h2>
 
 <div class="memitem">
@@ -491,22 +468,6 @@ param: highlighted_pattern: The pattern image to search for.
 param: direction: direction to key to: right or left (default)
 return: None.
 </pre> 
-</div>
-</div>
-<h2 class="memtitle">address_crash_reporter()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">def iris.api.helpers.general.address_crash_reporter </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<pre class="fragment">Close the popped up crash reporter.</pre> 
 </div>
 </div>
 <h2 class="memtitle">open_about_firefox()</h2>
