@@ -1,1 +1,58 @@
-TBD
+Firefox has the ability to auto-update itself. Iris has the ability to test this mechanism via two types of tests: **manual** and **background**.
+
+* The **manual update test** simulates the update process when a user visits the About Firefox menu, when an update is available.
+
+* The **background update test** simulates the process when an update is available upon launch of Firefox.
+
+The update tests are included in the Iris test repository, but are disabled by default due to their nature of changing the active test build. Therefore, running these tests requires specific configuration of Iris in two steps: editing the project's `config.ini` file, and passing in custom runtime parameters.
+
+<hr>
+
+### Editing the config file
+
+The `config.ini` file is found in the root of the Iris repo. It contains various default entries that can be used by test cases, as well as Iris itself. 
+
+The update tests rely on customized entries in this file. This is because the logic for update rules can change between Firefox releases, and must be entered manually. For more specific information on the latest update rules, use the `#releaseduty` IRC channel.
+
+Below is an example of update rules from the `config.ini` file that have been used to test Firefox. 
+
+```
+[Update]
+[{'channel': 'beta', 'os': 'win,linux,osx', 'starting_condition': '<56.0b3', 'steps': '56.0b3,latest'},
+{'channel': 'beta', 'os': 'win,linux,osx', 'starting_condition': '>=56.0b3', 'steps': 'latest'}]
+```
+
+**Properties:**
+
+* The `channel` is equal to the desired Firefox channel you wish to test. This can be `beta`, `release`, `dev`, or `esr`.
+
+* The `os` is used to specify up to three supported platforms that the test can be run on, which can be `win`, `linux`, and/or `osx`, separated by commas, with no spaces.
+
+* The `starting_condition` is the full version string of the desired Firefox build to begin from, prefixed with a combination of desired operators `>`, `<`, and/or `=`.
+
+* The `steps` are used to indicate which, if any, intermediate versions of Firefox are to be validated during the update process, and what the expected final version of Firefox should be.
+
+In the above example, `beta` is the desired channel to be run, and it is supported on all three platforms indicated. The next properties `starting_condition` and `steps` are the actual update rules. If the starting version is < 56.0b3, Firefox will be updated to 56.0b3 and after that to the latest available version. Otherwise, if the starting version is >= 56.0b3, Firefox will directly update to the latest available version. 
+
+<hr>
+
+### **Running the update tests**
+
+Choose the version of Firefox to test with the `-f` flag, equal to the specific version number of the build you wish to begin updating from. 
+
+Choose the desired locale with the `-l` flag, equal to any of the following values: `en-US, zh-CN, es-ES, ja, de, fr, ru, ar, ko, pt-PT, vi, pl, tr, ro`.
+
+Since the update tests are considered disabled by default - to avoid being accidentally run along side other tests - we use the override flag `-o` when running them. 
+
+**Examples:**
+
+```
+iris -t manual_update -f 55.0b3 -l ro -o
+iris -t background_update -f 60.0 -l ja -o
+```
+
+The first example runs the manual update test with the beta build Firefox 55.0b3, Romanian locale.
+
+The second example runs the background update test using the release build of Firefox 60.0, Japanese locale.
+
+Once again, the `-o` flag must be added to run these tests.
