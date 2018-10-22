@@ -18,8 +18,10 @@ Below is an example of update rules from the `config.ini` file that have been us
 
 ```
 [Update]
-[{'channel': 'beta', 'os': 'win,linux,osx', 'starting_condition': '<56.0b3', 'steps': '56.0b3,latest'},
-{'channel': 'beta', 'os': 'win,linux,osx', 'starting_condition': '>=56.0b3', 'steps': 'latest'}]
+[{'channel': 'beta', 'os': 'win,linux,osx', 'starting_condition': '<56.0b3', 
+'steps': '56.0b3,latest'},
+{'channel': 'beta', 'os': 'win,linux,osx', 'starting_condition': '>=56.0b3', 
+'steps': 'latest'}]
 ```
 
 **Properties:**
@@ -38,9 +40,9 @@ In the above example, `beta` is the desired channel to be run, and it is support
 
 ### **Running the update tests**
 
-Choose the version of Firefox to test with the `-f` flag, equal to the specific version number of the build you wish to begin updating from. 
+Choose the version of Firefox to test by using the `-f` flag, equal to the specific version number of the build you wish to begin updating from. 
 
-Choose the desired locale with the `-l` flag, equal to any of the following values: `en-US, zh-CN, es-ES, ja, de, fr, ru, ar, ko, pt-PT, vi, pl, tr, ro`.
+Choose the desired locale by using the `-l` flag, equal to any of the following values: `en-US, zh-CN, es-ES, ja, de, fr, ru, ar, ko, pt-PT, vi, pl, tr, ro`.
 
 Since the update tests are considered disabled by default - to avoid being accidentally run along side other tests - we use the override flag `-o` when running them. 
 
