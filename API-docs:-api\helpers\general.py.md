@@ -1,6 +1,7 @@
+
 <body>
-<h2 class="groupheader">Documentation of general.py functions</h2>
-<h2 class="memtitle">launch_firefox()</h2>
+<h1 class="groupheader">Documentation of general.py functions</h1>
+<h3 class="memtitle">launch_firefox()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -46,7 +47,7 @@
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">close_firefox()</h2>
+<h3 class="memtitle">close_firefox()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -63,7 +64,7 @@
 
 </div>
 </div>
-<h2 class="memtitle">restart_firefox()</h2>
+<h3 class="memtitle">restart_firefox()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -123,7 +124,7 @@
 </div>
 </div>
 
-<h2 class="memtitle">confirm_firefox_launch()</h2>
+<h3 class="memtitle">confirm_firefox_launch()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -155,7 +156,7 @@
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_region()</h2>
+<h3 class="memtitle">get_firefox_region()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -171,7 +172,7 @@
 <pre class="fragment">For now, just return the Primary Monitor.</pre> 
 </div>
 </div>
-<h2 class="memtitle">navigate_slow()</h2>
+<h3 class="memtitle">navigate_slow()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -194,7 +195,7 @@ The function handles typing 'Enter' to complete the action.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">navigate()</h2>
+<h3 class="memtitle">navigate()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -215,7 +216,7 @@ The function handles typing 'Enter' to complete the action.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_menu_modifier()</h2>
+<h3 class="memtitle">get_menu_modifier()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -231,7 +232,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Return the menu modifier.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_main_modifier()</h2>
+<h3 class="memtitle">get_main_modifier()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -247,7 +248,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Return the main modifier.</pre> 
 </div>
 </div>
-<h2 class="memtitle">copy_to_clipboard()</h2>
+<h3 class="memtitle">copy_to_clipboard()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -263,7 +264,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Return the value copied to clipboard.</pre> 
 </div>
 </div>
-<h2 class="memtitle">change_preference()</h2>
+<h3 class="memtitle">change_preference()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -295,7 +296,7 @@ The function handles typing 'Enter' to complete the action.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">reset_mouse()</h2>
+<h3 class="memtitle">reset_mouse()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -311,7 +312,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Reset mouse position to location (0, 0).</pre> 
 </div>
 </div>
-<h2 class="memtitle">login_site()</h2>
+<h3 class="memtitle">login_site()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -332,7 +333,7 @@ The function handles typing 'Enter' to complete the action.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">dont_save_password()</h2>
+<h3 class="memtitle">dont_save_password()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -348,7 +349,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Do not save the password for a login.</pre> 
 </div>
 </div>
-<h2 class="memtitle">click_hamburger_menu_option()</h2>
+<h3 class="memtitle">click_hamburger_menu_option()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -369,7 +370,7 @@ The function handles typing 'Enter' to complete the action.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">confirm_close_multiple_tabs()</h2>
+<h3 class="memtitle">confirm_close_multiple_tabs()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -385,7 +386,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Click confirm 'Close all tabs' for warning popup when multiple tabs are opened.</pre> 
 </div>
 </div>
-<h2 class="memtitle">click_auxiliary_window_control()</h2>
+<h3 class="memtitle">click_auxiliary_window_control()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -406,7 +407,7 @@ The function handles typing 'Enter' to complete the action.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">click_cancel_button()</h2>
+<h3 class="memtitle">click_cancel_button()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -422,7 +423,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Click cancel button.</pre> 
 </div>
 </div>
-<h2 class="memtitle">close_customize_page()</h2>
+<h3 class="memtitle">close_customize_page()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -438,7 +439,7 @@ The function handles typing 'Enter' to complete the action.
 <pre class="fragment">Close the 'Customize...' page by pressing the 'Done' button.</pre> 
 </div>
 </div>
-<h2 class="memtitle">key_to_one_off_search()</h2>
+<h3 class="memtitle">key_to_one_off_search()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -470,7 +471,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">open_about_firefox()</h2>
+<h3 class="memtitle">open_about_firefox()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -486,7 +487,7 @@ return: None.
 <pre class="fragment">Open the 'About Firefox' window.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_zoom_menu()</h2>
+<h3 class="memtitle">open_zoom_menu()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -502,7 +503,7 @@ return: None.
 <pre class="fragment">Open the 'Zoom' menu from the 'View' menu.</pre> 
 </div>
 </div>
-<h2 class="memtitle">repeat_key_down()</h2>
+<h3 class="memtitle">repeat_key_down()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -523,7 +524,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">repeat_key_up()</h2>
+<h3 class="memtitle">repeat_key_up()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -544,7 +545,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">select_zoom_menu_option()</h2>
+<h3 class="memtitle">select_zoom_menu_option()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -561,7 +562,7 @@ return: None.
 <pre class="fragment">Open the 'Zoom' menu from the 'View' menu and select option.</pre> 
 </div>
 </div>
-<h2 class="memtitle">select_location_bar_option()</h2>
+<h3 class="memtitle">select_location_bar_option()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -582,7 +583,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">create_region_from_image()</h2>
+<h3 class="memtitle">create_region_from_image()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -603,7 +604,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">create_region_for_url_bar()</h2>
+<h3 class="memtitle">create_region_for_url_bar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -619,7 +620,7 @@ return: None.
 <pre class="fragment">Create region for the right side of the url bar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">create_region_for_hamburger_menu()</h2>
+<h3 class="memtitle">create_region_for_hamburger_menu()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -635,7 +636,7 @@ return: None.
 <pre class="fragment">Create region for hamburger menu pop up.</pre> 
 </div>
 </div>
-<h2 class="memtitle">restore_window_from_taskbar()</h2>
+<h3 class="memtitle">restore_window_from_taskbar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -652,7 +653,7 @@ return: None.
 <pre class="fragment">Restore firefox from taskbar.</pre> 
 </div>
 </div>
-<h2 class="memtitle">open_library_menu()</h2>
+<h3 class="memtitle">open_library_menu()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -673,7 +674,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">remove_zoom_indicator_from_toolbar()</h2>
+<h3 class="memtitle">remove_zoom_indicator_from_toolbar()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -689,7 +690,7 @@ return: None.
 <pre class="fragment">Remove the zoom indicator from toolbar by clicking on the 'Remove from Toolbar' button.</pre> 
 </div>
 </div>
-<h2 class="memtitle">bookmark_options()</h2>
+<h3 class="memtitle">bookmark_options()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -710,7 +711,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">access_bookmarking_tools()</h2>
+<h3 class="memtitle">access_bookmarking_tools()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -731,7 +732,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">write_profile_prefs()</h2>
+<h3 class="memtitle">write_profile_prefs()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -752,7 +753,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">create_firefox_args()</h2>
+<h3 class="memtitle">create_firefox_args()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -773,7 +774,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">zoom_with_mouse_wheel()</h2>
+<h3 class="memtitle">zoom_with_mouse_wheel()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -805,7 +806,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">wait_for_firefox_restart()</h2>
+<h3 class="memtitle">wait_for_firefox_restart()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -821,7 +822,7 @@ return: None.
 <pre class="fragment">Wait for Firefox to restart.</pre> 
 </div>
 </div>
-<h2 class="memtitle">restore_firefox_focus()</h2>
+<h3 class="memtitle">restore_firefox_focus()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -837,7 +838,7 @@ return: None.
 <pre class="fragment">Restore Firefox focus by clicking inside the page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_version_from_about_config()</h2>
+<h3 class="memtitle">get_firefox_version_from_about_config()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -853,7 +854,7 @@ return: None.
 <pre class="fragment">Returns the Firefox version from 'about:config' page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_build_id_from_about_config()</h2>
+<h3 class="memtitle">get_firefox_build_id_from_about_config()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -869,7 +870,7 @@ return: None.
 <pre class="fragment">Returns the Firefox build id from 'about:config' page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_channel_from_about_config()</h2>
+<h3 class="memtitle">get_firefox_channel_from_about_config()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -885,7 +886,7 @@ return: None.
 <pre class="fragment">Returns the Firefox channel from 'about:config' page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_locale_from_about_config()</h2>
+<h3 class="memtitle">get_firefox_locale_from_about_config()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -901,7 +902,7 @@ return: None.
 <pre class="fragment">Returns the Firefox locale from 'about:config' page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_pref_value()</h2>
+<h3 class="memtitle">get_pref_value()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -922,7 +923,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_support_info()</h2>
+<h3 class="memtitle">get_support_info()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -938,7 +939,7 @@ return: None.
 <pre class="fragment">Returns support information as a JSON object from 'about:support' page.</pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_info()</h2>
+<h3 class="memtitle">get_firefox_info()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -958,7 +959,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_version()</h2>
+<h3 class="memtitle">get_firefox_version()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -978,7 +979,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_build_id()</h2>
+<h3 class="memtitle">get_firefox_build_id()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -998,7 +999,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_firefox_channel()</h2>
+<h3 class="memtitle">get_firefox_channel()</h3>
 
 <div class="memitem">
 <div class="memproto">
@@ -1018,7 +1019,7 @@ return: None.
 </pre> 
 </div>
 </div>
-<h2 class="memtitle">get_telemetry_info()</h2>
+<h3 class="memtitle">get_telemetry_info()</h3>
 
 <div class="memitem">
 <div class="memproto">
