@@ -1035,9 +1035,5 @@ return: None.
 </div>
 </div>
 
-</div>
-</div>
-</div><!-- contents -->
-<!-- start footer part -->
 </body>
 </html>
