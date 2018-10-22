@@ -12,23 +12,23 @@ iris [args]
 
 <hr>
 
-**Developing Iris**
+### **Developing Iris**
    * You can use the [Control Center](https://github.com/mozilla/iris/wiki/Control-Center) to configure Iris in a visual manner. This is done by default when invoking `iris`. 
    * You can use [command-line arguments](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start) for more low-level control over Iris. This will cause Iris to skip the Control Center and immediately run tests.
 
 <hr>
 
-**Deploying Iris**
+### **Deploying Iris**
    * If this is to be done via a script, cron job, or other mechanism, you will need to adjust the command line arguments to prevent the Control Center from launching. One simple way to do this is to specify the desired build you wish to test, e.g. `iris -f beta`. 
    * If you are invoking Iris in a cron job, special consideration will be needed so that the shell commands are properly executed in your script. In this case, replace use of `pipenv shell` with `pipenv run iris [args]`.
 
 <hr>
 
-**Email and Test Rail reporting**
+### **Email and Test Rail reporting**
    * Iris can be made to report results to an email address, as well as update a Test Rail run. Details of how to set up reporting are TBD.
 
 <hr>
 
-**Iris and virtualized environments**
+### **Iris and virtualized environments**
    * Iris may be used in a desktop virtual machine, such as VMware or VirtualBox. However, due to various issues with screen resolution, video drivers, key handling, and font sizes, the behavior can be unpredictable. It is not recommended for this reason. However, we are exploring solutions, and when we establish a standard configuration, we will provide details.
    * Iris is not currently able to be used in other types of virtualized environments, such as Docker images or some CI systems, due to issues with virtual screens and keyboards. If you are able to make this work, please [get in touch](https://github.com/mozilla/iris/wiki/Contributions) and share your success story.
