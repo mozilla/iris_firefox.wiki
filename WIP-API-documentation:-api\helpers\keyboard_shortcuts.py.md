@@ -1,5 +1,4 @@
 <body>
-<div class="contents">
 <h2 class="groupheader">Documentation of keyboard_shortcuts.py functions</h2>
 <h2 class="memtitle">navigate_back()</h2>
 
