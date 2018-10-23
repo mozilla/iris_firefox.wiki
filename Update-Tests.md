@@ -1,4 +1,4 @@
-Firefox has the ability to auto-update itself. Iris has the ability to test this mechanism via two types of tests: **manual** and **background**.
+Firefox has the ability to auto-update itself. Iris has the ability to test this mechanism via two types of update tests: **manual** and **background**.
 
 * The **manual update test** simulates the update process when a user visits the "About Firefox" menu, when an update is available.
 
