@@ -10,7 +10,7 @@ There are two main considerations to be taken for these images: **image capture*
 
 When writing any code in Iris that searches for an image, you will need to capture it using a tool capable of taking screenshots. All three platforms - [Mac](https://support.apple.com/en-us/HT201361), [Windows](https://www.lifewire.com/take-screenshot-windows-7-8-10-4049964), and [Linux](https://help.ubuntu.com/stable/ubuntu-help/screen-shot-record.html) - provide native tools for this.
 
-You can also use other programs, such as [Sikuli](http://www.sikulix.com/). Each tool has its own benefits, usually around ease-of-use. The main goal is to produce a PNG that is properly cropped to the area you wish to detect, for each platform that your code will run on.
+You can also use other programs, such as [Sikuli](http://www.sikulix.com/). Each tool has its own benefits, usually around ease-of-use. It can be tricky to capture certain images that require application focus, or appear at sporadic intervals. The end goal is to produce a PNG that is properly cropped to the area you wish to detect, for each platform that your code will run on.
 
 If you use a platform that has a high-resolution display - specifically, the Mac Retina screen - you will have to take an extra step after using the screenshot tools. These images are captured at twice the resolution as normal images. For this reason, these images will require a file name indicating this property, which is equal to the name of the image plus a suffix of `@2x.png`. 
 
