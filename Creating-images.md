@@ -1,6 +1,6 @@
 Iris searches for images on the screen. These images are captured by test case authors and developers beforehand, to validate that a given condition has been met. 
 
-During a test run, core APIs such as `exists`, `wait`, and `wait_vanish` all use these images to confirm their presence, or lack thereof.
+During a test run, core APIs such as `exists`, `wait`, and `wait_vanish` use these images to confirm their presence, or lack thereof.
 
 There are two main considerations to be taken for these images: **image capture** and **pattern creation**.
 
@@ -32,12 +32,12 @@ When you have created your images, they must be placed in the project, in the co
 
 Once you have produced finished screen captures - correctly-named PNGs - place them in the proper location relative to the calling code. Full instructions on how to determine this location are below. A misplaced image will cause a runtime error, and the code will fail. 
 
-Within each directory of the project exists a subdirectory named images, and within that, subdirectories named after supported platforms: `osx`, `linux`, `win`, and `win7`. There is also a directory named `common`. 
+Within each directory of the project exists a subdirectory named `images`, and within that, subdirectories named after supported platforms: `osx`, `linux`, `win`, and `win7`. There is also a directory named `common`. 
 
 **Note:**<br>
 The platform `win` denotes Windows 10.
 
-For example, you need to place an image named `logo.png`, and your code lives in `/tests/some_package/window_test.py`. By consulting the four use cases below, choose the location(s) for your image file(s).
+For example, you might need to place an image named `logo.png`, and your code lives in `/tests/some_package/window_test.py`. By consulting the four use cases below, choose the location(s) for your image file(s).
 
 
 1. **Use case:**
