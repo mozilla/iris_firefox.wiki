@@ -110,7 +110,7 @@ else:
 
 **Order of image importance**
 
-Iris gives you the flexibility of determining if an image needs to be platform- or locale-specific, or if it can be used everywhere (`common`). To do this, image lookup is performed at runtime in order of specificity. 
+Iris gives you the flexibility of determining if an image needs to be platform- or locale-specific, or if it can be used everywhere (`common`). To do this, image lookup is performed at runtime in order of specificity. Iris will use the first image that it finds that matches a supported path.
 
 1. Inside current platform > locale
 2. Inside common > locale
