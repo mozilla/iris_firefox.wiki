@@ -17,7 +17,7 @@
 * [Contributors](https://github.com/mozilla/iris/wiki/Contributions) 
 * Creating a test case
 * Developer requirements
-* Creating images and Patterns (capture, tools, format, location)
+* [Creating images](https://github.com/mozilla/iris/wiki/Creating-images)
 * [Iris APIs](https://github.com/mozilla/iris/wiki/API-Docs)
 * Code style guide
 
