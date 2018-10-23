@@ -9,7 +9,6 @@
 **Running Iris**
 * [Basic workflow](https://github.com/mozilla/iris/wiki/Basic-Workflow)
   * [Email reports](https://github.com/mozilla/iris/wiki/Generating-email-reports)
-  * [Test Rail integration]()
 * [Useful examples](https://github.com/mozilla/iris/wiki/Useful-examples)
 * [Using the Control Center](https://github.com/mozilla/iris/wiki/Control-Center)
 * [Runtime argument list](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start)
