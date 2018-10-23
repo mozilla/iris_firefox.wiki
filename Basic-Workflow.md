@@ -25,7 +25,8 @@ iris [args]
 <hr>
 
 ### **Email and Test Rail reporting**
-   * Iris can be made to [report results to an email address](https://github.com/mozilla/iris/wiki/Generating-email-reports), as well as update a Test Rail run. 
+   * Iris can be made to [report results to an email address](https://github.com/mozilla/iris/wiki/Generating-email-reports).
+   * Test cases in Iris are mapped to Test Rail IDs. To configure Iris to create and update a Test Rail run, edit the `config.ini` file in the root of the Iris repo and search for the section `[Test_rail]`. Enter in your own username, password, and URL. Please note that this is your personal, private information, and as such, this file is not intended to be put in a public repo. As such, to use this feature, you must be comfortable storing your Test Rail credentials in plaintext on your computer.  
 
 <hr>
 
