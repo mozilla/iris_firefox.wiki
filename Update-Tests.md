@@ -34,7 +34,9 @@ Below is an example of update rules from the `config.ini` file that have been us
 
 * The `steps` are used to indicate which, if any, intermediate versions of Firefox are to be validated during the update process, and what the expected final version of Firefox should be.
 
-In the above example, `beta` is the desired channel to be run, and it is supported on all three platforms indicated. The next properties `starting_condition` and `steps` are the actual update rules. If the starting version is < 56.0b3, Firefox will be updated to 56.0b3 and after that to the latest available version. Otherwise, if the starting version is >= 56.0b3, Firefox will directly update to the latest available version. 
+In the above example, `beta` is the desired channel to be run, and it is supported on all three platforms indicated. The next properties `starting_condition` and `steps` define the actual update rule. If the starting version is < 56.0b3, Firefox will be updated to 56.0b3 and after that to the latest available version. Otherwise, if the starting version is >= 56.0b3, Firefox will directly update to the latest available version. 
+
+Note that there are actually two items within this one config file entry above. Each one is a rule and is applied to your update run. There is no validation provided for potentially conflicting rules, so use caution. 
 
 <hr>
 
@@ -44,7 +46,7 @@ Choose the version of Firefox to test by using the `-f` flag, equal to the speci
 
 Choose the desired locale by using the `-l` flag, equal to any of the following values: `en-US, zh-CN, es-ES, ja, de, fr, ru, ar, ko, pt-PT, vi, pl, tr, ro`.
 
-Since the update tests are considered disabled by default - to avoid being accidentally run along side other tests - we use the override flag `-o` when running them. 
+Since the update tests are considered disabled by default - to avoid being accidentally run alongside other tests - we use the override flag `-o` when running them. 
 
 **Examples:**
 
