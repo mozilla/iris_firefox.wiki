@@ -25,7 +25,7 @@ iris [args]
 <hr>
 
 ### **Email and Test Rail reporting**
-   * Iris can be made to report results to an email address, as well as update a Test Rail run. Details of how to set up reporting are TBD.
+   * Iris can be made to [report results to an email address](https://github.com/mozilla/iris/wiki/Generating-email-reports), as well as update a Test Rail run. 
 
 <hr>
 
