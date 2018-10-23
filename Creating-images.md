@@ -1,12 +1,12 @@
 Iris searches for images on the screen. These images are captured by test case authors and developers beforehand. During a test run, core APIs such as `exists`, `wait`, and `wait_vanish` use these images to confirm their on-screen presence, or lack thereof.
 
-There are two main considerations to be taken for these images: **image capture** and **pattern creation**.
+There are two main considerations to be taken for these images: [image capture](https://github.com/mozilla/iris/wiki/Creating-images#capturing-images) and [pattern creation](https://github.com/mozilla/iris/wiki/Creating-images#creating-patterns).
 
 <hr>
 
 ### Capturing images
 
-When writing any code in Iris that searches for an image, you will need to capture it using a tool capable of taking screenshots. All three platforms - [Mac](https://support.apple.com/en-us/HT201361), [Windows](https://www.lifewire.com/take-screenshot-windows-7-8-10-4049964), and [Linux](https://help.ubuntu.com/stable/ubuntu-help/screen-shot-record.html) - provide native tools for this.
+When writing any code in Iris that searches for an image, you will need to capture it using a tool capable of taking screenshots. All supported platforms - [Mac](https://support.apple.com/en-us/HT201361), [Windows](https://www.lifewire.com/take-screenshot-windows-7-8-10-4049964), and [Linux](https://help.ubuntu.com/stable/ubuntu-help/screen-shot-record.html) - provide native tools for this.
 
 You can also use other programs, such as [Sikuli](http://www.sikulix.com/). Each tool has its own benefits, usually around ease-of-use. It can be tricky to capture certain images that require application focus, or appear at sporadic intervals. The end goal is to produce a PNG that is properly cropped to the area you wish to detect, for each platform that your code will run on.
 
