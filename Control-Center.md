@@ -1,16 +1,16 @@
 The Control Center is a web-driven interface that launches by default upon invoking Iris. It serves two main purposes:
 
-1. **View past runs.**
+1. [View past runs.]()
    * The index page contains a list of past runs with basic information, and a link to a detailed run page.
    * The run page provides all of the metadata of a given run, as well as details of each executed test. This can be used to debug a failed run, as the page provides links to debug images, console logging, and other saved output.
 
-2. **Configure and launch a new run.**
+2. [Configure and launch a new run.]()
    * A list of all tests is provided, with the ability to enable/disable tests on a package or individual basis. 
    * Desired characteristics of the test build, such as channel and locale, can be chosen, as well other runtime parameters. 
 
 <hr>
 
-**To view past runs:**
+### To view past runs:
 1. Launch the Control Center by simply typing `iris` in the console. The feature is enabled when Iris is invoked, either with no parameters, or with the `-k` flag. 
    * _Note: If you use any other combination of runtime flags, the Control Center is not launched. In this case, it is assumed that the user does not require a visual interface and prefers to work with command-line arguments._
 2. The topmost element on the opening page is the runs table. If this is the first time you have run Iris, it will be empty. 
@@ -25,7 +25,7 @@ The Control Center is a web-driven interface that launches by default upon invok
 
 <hr>
 
-**To launch a new run:**
+### To launch a new run:
 1. On the initial index page, view the test package list.
 2. Click on packages or tests included within to add to the run.
 3. Select a build and locale of Firefox, or leave the defaults.
