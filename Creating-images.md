@@ -1,6 +1,4 @@
-Iris searches for images on the screen. These images are captured by test case authors and developers beforehand, to validate that a given condition has been met. 
-
-During a test run, core APIs such as `exists`, `wait`, and `wait_vanish` use these images to confirm their presence, or lack thereof.
+Iris searches for images on the screen. These images are captured by test case authors and developers beforehand. During a test run, core APIs such as `exists`, `wait`, and `wait_vanish` use these images to confirm their on-screen presence, or lack thereof.
 
 There are two main considerations to be taken for these images: **image capture** and **pattern creation**.
 
