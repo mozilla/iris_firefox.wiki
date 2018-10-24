@@ -23,7 +23,6 @@
 * [Code style guide](https://github.com/mozilla/iris/wiki/Code-style-guide)
 
 **Iris Team Workflow**
-* Code submission guidelines
-* The revision process 
+* [Getting code into Iris](https://github.com/mozilla/iris/wiki/Developer-workflow)
 * Communicating with the Iris team
 * Merge process and Sheriff process
