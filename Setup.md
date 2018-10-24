@@ -35,10 +35,12 @@ iris
 
 ## Windows 7 / Windows 10 instructions:
 
-1. (Windows 7 only) Install [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595). The default version of Powershell on Windows 7 is likely not supported.
-2. Install [Firefox](https://www.mozilla.org/en-US/firefox/new/) if you don't already have it.
-3. Launch the terminal.
-4. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
+**Note: **<br>
+Windows 7 requires [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595), which may require an update from the default version installed. Also, be sure to run the latest Windows update to get the [.NET framework version 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653).
+
+1. Install [Firefox](https://www.mozilla.org/en-US/firefox/new/) if you don't already have it.
+2. Launch the terminal.
+3. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
 
 ```
 git clone https://github.com/mozilla/iris
@@ -46,14 +48,14 @@ cd iris
 bootstrap\bootstrap.sh
 ```
 
-5. Install project requirements and activate the virtualenv.
+4. Install project requirements and activate the virtualenv.
 
 ```
 pipenv install
 pipenv shell
 ```
 
-6. Run Iris.
+5. Run Iris.
 
 ```
 iris
