@@ -20,7 +20,7 @@
 * Developer requirements
 * [Creating images](https://github.com/mozilla/iris/wiki/Creating-images)
 * [Iris APIs](https://github.com/mozilla/iris/wiki/API-Docs)
-* Code style guide
+* [Code style guide](https://github.com/mozilla/iris/wiki/Code-style-guide)
 
 **Iris Team Workflow**
 * Code submission guidelines
