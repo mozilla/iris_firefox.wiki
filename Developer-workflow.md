@@ -22,7 +22,7 @@ git checkout -b issue_2002
 **Note:**<br>We generally rebase commits rather than squash them, to retain original authorship information. If you have multiple commits that you want to eliminate, be sure to clean those up before final submission.
 6. Request a review by posting a message in the GitHub issue. Include the type of review you'd like. [See below for important information about code review](https://github.com/mozilla/iris/wiki/Developer-workflow#code-review).
 7. Once approved, your code will be landed by the sheriff on duty.
-8. Issues are generally closed on Fridays when we merge. 
+8. Issues are generally closed on Fridays when we merge.
  
 <hr>
 
