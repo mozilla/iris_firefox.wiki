@@ -1,3 +1,9 @@
+Note: this page partially obsolete and a better example lives [here](https://github.com/mozilla/iris/wiki/Developer-workflow).
+
+<hr>
+
+
+
 All work in Iris is tracked in Github issues. When you have been assigned an issue, do the following.
 
 * Get the latest "dev" branch
