@@ -44,6 +44,6 @@ Submitting code for revision does not mean a submission will be guaranteed to be
 * Loss of ownership of code. Technically speaking, more than one person is writing the code.
 * Depending on Git usage, statistics on code authorship may be inaccurate when it finally lands. This is a concern for some people.
 
-
+When your code is ready, specify if you'd like a standard review, or a revision. 
 
 
