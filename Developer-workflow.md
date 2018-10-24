@@ -6,6 +6,8 @@ The `master` branch contains the latest stable version of the project. During th
 * Requests for review, and code approvals, are done in the GitHub issue.
 * Commit messages should be descriptive and follow proper spelling and grammar.
 
+### Getting your code into Iris
+
 If you are not a direct contributor to this repo, then you will be working from your own fork of Iris. Otherwise, the steps are the same.
 
 1. Have an issue assigned to you to work on.
@@ -16,14 +18,13 @@ git checkout dev
 git checkout -b issue_2002
 ```
 4. Do your work.
-5. When you are finished, rebase to the upstream `dev` branch to minimize merge problems.
-**Note:**
-* We generally rebase commits rather than squash them, to retain original authorship information. If you have multiple commits that you want to eliminate, be sure to clean those up before final submission.
-6. Request a review by posting a message in the GitHub issue. Include the type of review you'd like. See below for important information about code review.
+5. When you are finished, rebase to the upstream `dev` branch to minimize merge problems.<br>
+**Note:**<br>We generally rebase commits rather than squash them, to retain original authorship information. If you have multiple commits that you want to eliminate, be sure to clean those up before final submission.
+6. Request a review by posting a message in the GitHub issue. Include the type of review you'd like. [See below for important information about code review](https://github.com/mozilla/iris/wiki/Developer-workflow#code-review).
 7. Once approved, your code will be landed by the sheriff on duty.
 8. Issues are generally closed on Fridays when we merge. 
  
-
+<hr>
 
 ### Code review
 
