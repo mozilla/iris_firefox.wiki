@@ -35,7 +35,7 @@ Just as it sounds, revision means that the reviewer will, in addition to review,
 **Advantages to the revision process:**<br>
 * Code does not have to be perfect to be considered a submission.
 * Moves faster than the standard review process due to less iterations.
-* Contributor can learn from a working example and hopefully improve.
+* Contributor can learn from a working example and improve.
 * Multiple people working on the same code motivates all parties to create the best result.
 
 Submitting code for revision does not mean a submission will be guaranteed to be accepted as such. If the code needs substantial work, the reviewer may send it back without edits to request changes. The goal of revision is to accelerate the process and optimize the efforts of all parties involved. 
