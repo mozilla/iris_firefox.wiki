@@ -35,7 +35,7 @@ iris
 
 ## Windows 7 / Windows 10 instructions:
 
-**Note: **<br>
+**Note:**<br>
 Windows 7 requires [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595), which may require an update from the default version installed. Also, be sure to run the latest Windows update to get the [.NET framework version 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653).
 
 1. Install [Firefox](https://www.mozilla.org/en-US/firefox/new/) if you don't already have it.
