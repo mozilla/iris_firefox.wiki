@@ -28,7 +28,7 @@ git checkout -b issue_2002
 
 ### Code review
 
-Like most software, Iris is reviewed by a project developer. However, we are offering a new type of review that we feel can help beginners get their code landed faster, and hopefully eliminate some of the barriers to becoming a community member. We call this process **revision**.
+Like most software, code in Iris is reviewed by a project developer. However, we are offering a new type of review that we feel can help beginners get their code landed faster, and hopefully eliminate some of the barriers to becoming a community member. We call this process **revision**.
 
 Just as it sounds, revision means that the reviewer will, in addition to review, make direct edits to code to correct it for any logical or style problems. After a revision, the reviewer may or may not pass it back to the contributor for more work. They may also just choose to land it.
 
@@ -41,9 +41,9 @@ Just as it sounds, revision means that the reviewer will, in addition to review,
 Submitting code for revision does not mean a submission will be guaranteed to be accepted as such. If the code needs substantial work, the reviewer may send it back without edits to request changes. The goal of revision is to accelerate the process and optimize the efforts of all parties involved. 
 
 **Potential disadvantages to revision:**<br>
-* Loss of ownership of code. Technically speaking, more than one person is writing the code.
+* Loss of ownership of code. Technically speaking, more than one person is writing it.
 * Depending on Git usage, statistics on code authorship may be inaccurate when it finally lands. This is a concern for some people.
 
-When your code is ready, specify if you'd like a standard review, or a revision. 
+When your submission is ready, specify if you'd like a standard review, or a revision. 
 
 
