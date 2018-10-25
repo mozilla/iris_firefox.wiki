@@ -26,4 +26,4 @@
 **Iris Team Workflow**
 * [Getting code into Iris](https://github.com/mozilla/iris/wiki/Developer-workflow)
 * Communicating with the Iris team
-* Merge process and Sheriff process
+* [Sheriff and merge process](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process)
