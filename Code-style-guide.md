@@ -1,6 +1,8 @@
 Iris follows fairly standard conventions with regard to code. The most obvious is the [PEP 8 standard](https://www.python.org/dev/peps/pep-0008/) for Python. While we do not obey every PEP 8 rule, in general, they are good practice. Use the PEP 8 inspector in your IDE or similar to find problems.
+<br>
 
-* PEP 8 for Python files, including:
+**Some of our standards include:**<br>
+* PEP 8 for Python files
   * Whitespace - spaces and line returns
   * Comment formatting - single-line and multiline
   * Variable, function, and class naming
