@@ -13,7 +13,7 @@ You can also use other programs, such as [Sikuli](http://www.sikulix.com/). Each
 If you use a platform that has a high-resolution display - specifically, the Mac Retina screen - you will have to take an extra step after using the screenshot tools. These images are captured at twice the resolution as normal images. For this reason, these images will require a file name indicating this property, which is equal to the name of the image plus a suffix of `@2x.png`. 
 
 **Note:**<br>
-Images captured via Sikuli on the Mac Retina configuration are normal resolution and do not require unique naming.
+Images captured via Sikuli on the Mac Retina configuration are normal resolution and do not require special naming.
 
 For example, if you wish to call an image `home_button.png` on most platforms, but have a high-resolution image on Mac Retina, it will be named `home_button@2x.png` just for this platform. It is OK to have a mix of normal and high-resolution images, as long as they are properly named. Iris does the conversion automatically.
 
