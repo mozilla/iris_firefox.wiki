@@ -1,4 +1,7 @@
-Once code has been approved by a reviewer, the sheriff on duty can perform a merge into the `dev` branch. No branches will be approved for merge into `dev` without the sheriff's approval.
+Once code has been approved by a reviewer, the [sheriff](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process#sheriff-process
+) on duty can perform a merge into the `dev` branch. No branches will be approved for [merge](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process#merge-process) into `dev` without the sheriff's approval.
+
+<hr>
 
 ### Sheriff process
 1. Developer submits work for review.
@@ -17,6 +20,7 @@ Once code has been approved by a reviewer, the sheriff on duty can perform a mer
 11. The sheriff submits the PR to perform the merge.
 12. The branch is not deleted, and the GitHub issue remains open. That will be taken care of during the merge process.
 
+<hr>
 
 ### Merge process
 1. On Fridays, all final check-ins are completed.
