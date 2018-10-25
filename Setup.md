@@ -13,12 +13,12 @@
 1. Install [Firefox](https://www.mozilla.org/en-US/firefox/new/) if you don't already have it.
 2. Clone the Iris repo.
 ```
+cd ~
 git clone https://github.com/mozilla/iris
-cd iris
 ```
 3. Run the Mac bootstrap script.
 ```
-cd ~/iris
+cd iris
 ./bootstrap/bootstrap.sh
 ```
 4. **Restart** your Mac in order for certain libraries to be recognized.
