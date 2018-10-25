@@ -3,7 +3,7 @@ The `master` branch contains the latest stable version of the project. During th
 **Some other conventions:**<br>
 * All work in Iris is tracked via GitHub issues. No code is checked in without one. 
 * Each branch must be named for the issue that it addresses, e.g. `issue_250`. 
-* Requests for review, and code approvals, are done in the GitHub issue.
+* Requests for review - and code approvals - are done in the GitHub issue.
 * Commit messages should be descriptive and follow proper spelling and grammar.
 
 ### Getting your code into Iris
