@@ -47,7 +47,7 @@ Image that can be used on all platforms and locales.
 ```
 
 2. **Use case:**
-Image that is platform-specific.
+Image that is platform-specific, but supports all locales.
 
 **Location:**
 ```
