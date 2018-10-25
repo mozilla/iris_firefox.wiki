@@ -1,4 +1,4 @@
-The `master` branch contains the latest stable version of the project. During the week, all check-ins are made to an intermediate branch called `dev` that is cut from the `master` branch on Fridays, when we merge. The `dev` branch is the only branch that is allowed to merge directly to `master`.
+The `master` branch contains the latest stable version of the project. During the week, all check-ins are made to an intermediate branch called `dev`. On Fridays, we merge `dev` to `master`, and cut a new `dev` branch from it. The `dev` branch is the only branch that is allowed to merge directly to `master`.
 
 **Some other conventions:**<br>
 * All work in Iris is tracked via GitHub issues. No code is checked in without one. 
@@ -8,7 +8,7 @@ The `master` branch contains the latest stable version of the project. During th
 
 ### Getting your code into Iris
 
-If you are not a direct contributor to this repo, then you will be working from your own fork of Iris. Otherwise, the steps are the same.
+If you are not a direct contributor to this repo, then you will be working from your own fork of Iris. Either way, the steps below are the same.
 
 1. Have an issue assigned to you to work on.
 2. Sync to the latest `dev` branch.
