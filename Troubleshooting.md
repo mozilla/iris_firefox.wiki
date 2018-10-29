@@ -1,4 +1,4 @@
-This page is divided into two main sections - system troubleshooting and Iris troubleshooting. More details to be added soon.
+This page is divided into two main sections - [system troubleshooting](https://github.com/mozilla/iris/wiki/Troubleshooting#system-troubleshooting) and [Iris troubleshooting](https://github.com/mozilla/iris/wiki/Troubleshooting#iris-troubleshooting). More details to be added soon.
 
 <hr>
 
