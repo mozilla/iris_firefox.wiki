@@ -84,6 +84,9 @@ Platform- and locale-specific image.
 ```
 
 
+***
+
+
 **Using the image in code**
 
 All images in Iris are referenced by instantiation of a `Pattern` object. Pass the file name of the image to the `Pattern` constructor to create this object. 
@@ -99,6 +102,9 @@ if exists(iris_image):
 else:
     different_steps()
 ```
+
+***
+
 
 **Special considerations for platform-specific images**
 
