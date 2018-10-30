@@ -10,14 +10,21 @@ When writing any code in Iris that searches for an image, you will need to captu
 
 You can also use other programs, such as [Sikuli](http://www.sikulix.com/). Each tool has its own benefits, usually around ease-of-use. It can be tricky to capture certain images that require application focus, or appear at sporadic intervals. The end goal is to produce a PNG that is properly cropped to the area you wish to detect, for each platform that your code will run on.
 
-If you use a platform that has a high-resolution display - specifically, the Mac Retina screen - you will have to take an extra step after using the screenshot tools. These images are captured at twice the resolution as normal images. For this reason, these images will require a file name indicating this property, which is equal to the name of the image plus a suffix of `@2x.png`. 
 
-**Note:**<br>
-Images captured via Sikuli on the Mac Retina configuration are normal resolution and do not require special naming.
+***
+
+
+**Special note for high-resolution displays**
+
+If you use a platform that has a high-resolution display - specifically, the Mac Retina screen - you will have to take an extra step after using the screenshot tools. These images are captured at twice the resolution as normal images. For this reason, these images will require a file name indicating this property, which is equal to the name of the image plus a suffix of `@2x.png`. 
 
 For example, if you wish to call an image `home_button.png` on most platforms, but have a high-resolution image on Mac Retina, it will be named `home_button@2x.png` just for this platform. It is OK to have a mix of normal and high-resolution images, as long as they are properly named. Iris does the conversion automatically.
 
 **Note:**<br>
+Images captured via Sikuli on the Mac Retina configuration are normal resolution and do not require special naming.
+
+***
+
 Images are named in lower case, and spaces are substituted with underscores. Aside from the character `@` in the use case above, no other non-alphanumeric characters are allowed.
 
 When you have created your images, they must be placed in the project, in the correct directories relative to your code. Some use cases will allow one image to work on all platforms and locales, while others will require multiple images for each platform and/or locale.
@@ -105,6 +112,10 @@ if Settings.is_linux():
 else:
     # Logic for other platforms goes here.
 ```
+
+
+***
+
 
 **Order of image importance**
 
