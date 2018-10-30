@@ -11,6 +11,9 @@ Iris follows fairly standard conventions with regard to code. The most obvious i
     * Order
     * Avoid wildcards when possible
     * Delete when unused
+* Comments
+    * Use hash comments when documenting internal-only functions
+    * Use triple-quote comments when documenting external functions, intended to be part of the API
 * Python file names
   * lowercase
   * underscores in place of spaces
