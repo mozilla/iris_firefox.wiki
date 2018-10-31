@@ -8,7 +8,13 @@ If you have been able to get that far, but still experience errors in Iris, star
 
 1. Follow the [setup instructions](https://github.com/mozilla/iris/wiki/Setup) exactly. The bootstrap script must be run in order for all project dependencies to be installed. 
 2. Run the bootstrap script again and reboot.
-3. Run the bash help script located in the root of the project at `/tools/platform_check.sh`.
+3. Run the bash help script located in the root of the project:
+```
+cd ~
+cd iris
+cd tools
+./platform_check.sh
+```
 4. Look for any errors in red that indicate a system misconfiguration and correct them.
 
 ### Iris troubleshooting
@@ -18,12 +24,16 @@ If you have been able to get that far, but still experience errors in Iris, star
 3. Review the [setup document](https://github.com/mozilla/iris/wiki/Setup) and make sure you've made any system-specific configurations required for your platform.
 4. With a new terminal instance, follow the command-line instructions in the [setup document](https://github.com/mozilla/iris/wiki/Setup) to create your virtualenv. 
 ```
-cd ~/iris
+cd ~
+cd iris
 pipenv install
 pipenv shell
 ```
 5. Once you have successfully set up the virtualenv, run the project help script:<br>
-`python /tools/project_check.py`
+```
+cd tools
+python project_check.py
+```
 6. Look for any errors in red that indicate a misconfiguration. 
 
 **Some things you can do if you get errors in this script:**<br>
