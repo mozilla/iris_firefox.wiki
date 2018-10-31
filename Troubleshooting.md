@@ -16,7 +16,12 @@ If you have been able to get that far, but still experience errors in Iris, star
 1. Close all instances of Firefox on your system before running Iris.
 2. Make sure keys such as capslock, numlock, and scroll lock are not toggled on.
 3. Review the [setup document](https://github.com/mozilla/iris/wiki/Setup) and make sure you've made any system-specific configurations required for your platform.
-4. With a new terminal instance, follow the command-line instructions in the [setup document](https://github.com/mozilla/iris/wiki/Setup) to create your virtualenv and to run Iris. 
+4. With a new terminal instance, follow the command-line instructions in the [setup document](https://github.com/mozilla/iris/wiki/Setup) to create your virtualenv. 
+```
+cd ~/iris
+pipenv install
+pipenv shell
+```
 5. Once you have successfully set up the virtualenv, run the project help script:<br>
 `python /tools/project_check.py`
 6. Look for any errors in red that indicate a misconfiguration. 
