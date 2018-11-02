@@ -1,8 +1,7 @@
-Work In Progress...
+Work In Progress...  Need the live docs to land on Master. then we can begin to populate links below
 
 **Core APIs**
-* [Core](https://github.com/mozilla/iris/wiki/API-docs:-api%5Ccore%5C*)
+* Links to live docs coming soon
 
 **Firefox API's**
-* [Keyboard Shortcuts](https://github.com/mozilla/iris/wiki/API-docs:-api%5Chelpers%5Ckeyboard_shortcuts.py)
-* [General](https://github.com/mozilla/iris/wiki/API-docs:-api%5Chelpers%5Cgeneral.py)
+* Links to live docs coming soon
