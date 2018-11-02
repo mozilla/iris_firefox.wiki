@@ -1,4 +1,4 @@
-Work In Progress...  Need the live docs to land on Master. then we can begin to populate links below
+Work In Progress...  Need the live docs to land on Master. Then we can begin to populate links below.
 
 **Core APIs**
 * Links to live docs coming soon
