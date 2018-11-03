@@ -22,7 +22,7 @@ drag_and_drop_within_awesomebar
 
 ### Editing the config file
 
-The `config.ini` file lives in root of the Iris repo. It contains user-specific data that is read by your local Iris configuration. While it already contains some entries, it is considered to be your personal data. For email reporting, you will need to enter in private credentials for an email account, in plaintext, so you will likely not want to check in your changes to a public code repo. You are making a security decision about this email account. As such, use this feature at your own discretion. 
+The `config.ini` file lives in root of the Iris repo. It contains user-specific data that is read by your local Iris configuration. While it already contains some entries, it is considered to be your personal data. For email reporting, you will need to enter in private credentials for an email account, in plaintext, so you will likely not want to check in your changes to a public code repo. You are making a security decision about this email account. As such, **use this feature at your own discretion**. 
 
 **Example:**
 
