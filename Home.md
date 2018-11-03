@@ -16,6 +16,6 @@ Some basic principles of Iris:
 
 This project - built in Python - was inspired by [Sikuli](http://sikulix.com/) and its API. If you've never heard of Sikuli before, it is highly recommended that you view their demos, download their tools, and experiment with it. The concepts learned from Sikuli - and even large parts of their core API - are applicable to Iris.
 
-Like Sikuli, Iris aims to appeal to novice Python programmers, as well as anyone else who wishes to make it better. 
+Like Sikuli, Iris aims to appeal to novice Python programmers, as well as anyone else who wishes to make Firefox better. 
 
 If you are interested in helping with Iris, great! See our [contributor page](https://github.com/mozilla/iris/wiki/Contributions) for more information.
