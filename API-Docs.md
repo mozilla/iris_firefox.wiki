@@ -1,7 +1,12 @@
-Work In Progress...  Need the live docs to land on Master. Then we can begin to populate links below.
+Iris includes many classes and functions available to help make test case writing much easier.  As we expand test case coverage in Iris, more helpers will be developed to continue to make test case writing easy. Below are links to the documentation of available APIs to use in your test case development.
 
-**Core APIs**
-* Links to live docs coming soon
+<hr>
 
-**Firefox API's**
-* Links to live docs coming soon
+### **Functions**
+   * An [alphabetized list](https://mozilla.github.io/iris/namespacemembers.html) of available functions. These range from simple keyboard shortcuts to executing more complex Firefox UI functionality.
+
+<hr>
+
+### **Classes**
+   * Iris has [core API's](https://mozilla.github.io/iris/namespaceiris_1_1api_1_1core.html) that are essential for test case development. These are the fundemental Iris tools at your disposal.
+   * A subset of the above are dedicated to [Firefox UI](https://mozilla.github.io/iris/namespaceiris_1_1api_1_1core_1_1firefox__ui.html). This is a continuously expanding group of API's implemented specifically to help with centralizing elements of the Firefox user interface.
