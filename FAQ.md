@@ -15,3 +15,7 @@ A: The first iteration of this project was written on top of Sikuli's Jython API
 **Q: Can I use Iris to test other web browsers? Or other pieces of software?**
 
 A: While the underlying logic that drives Iris could be separated and used to build something like this, it was not built with that in mind. It is a Firefox test tool. 
+
+**Q: Who uses Iris?**
+
+A: Iris is intended for use within QA teams at Mozilla as a stand-alone tool, to automate tests that are currently being performed manually. 
