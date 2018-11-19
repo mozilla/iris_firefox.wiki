@@ -41,3 +41,22 @@ python project_check.py
 * Restart your terminal and/or computer.
 * Update to the latest version of Iris via `git pull` and try the above steps again. 
 * Delete the local clone of Iris and start over.
+
+### Common Issues and Workarounds
+#### pipenv install times out
+`pipenv install` may timeout when trying to create Pipfile.lock, resulting in an error similar to the following:
+```
+Pipfile.lock not found, creating…
+Locking [dev-packages] dependencies…
+Locking [packages] dependencies…
+Traceback (most recent call last):
+  File "/usr/local/Cellar/pipenv/2018.11.14/libexec/lib/python3.7/site-packages/pipenv/vendor/pexpect/expect.py", line 109, in expect_loop
+    return self.timeout()
+  File "/usr/local/Cellar/pipenv/2018.11.14/libexec/lib/python3.7/site-packages/pipenv/vendor/pexpect/expect.py", line 82, in timeout
+    raise TIMEOUT(msg)
+pexpect.exceptions.TIMEOUT: <pexpect.popen_spawn.PopenSpawn object at 0x104cfc4e0>
+searcher: searcher_re:
+    0: re.compile('\n')
+```
+
+To work around this issue, wait a minute and try running `pipenv install` again.
