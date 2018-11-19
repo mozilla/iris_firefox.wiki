@@ -1,4 +1,3 @@
-# Communicating with the Iris team
 _**The Mozilla Iris project is a new project and as such are just beginning to develop our systems of communication and collaboration. If you have a suggestion as to how we could become more accessible [please let us know](mailto:iris@mozilla.com).**_
 
 If you have a bug report or wish to request a feature please [file a github issue](https://github.com/mozilla/iris/issues).
