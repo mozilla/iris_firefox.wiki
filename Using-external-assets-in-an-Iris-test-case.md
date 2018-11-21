@@ -2,7 +2,7 @@ Iris is able to test against live web sites. However, it's not a good idea to de
 
 * A **local file** is a dependent file that lives in a reserved location relative to your Iris test. For example, if your test `tests/history/history_menu.py` wishes to access a local file called `foo.jpg`, it would then be located at `tests/history/assets/history_menu/foo.jpg`. You should place the asset(s) there, and create the directory if it does not exist. Also, you do not need to hard-code this location in your test. For convenience, the `BaseTest` class has a method accessible via `self.get_asset_path(file_name)` that will return the fully-qualified path for you. 
 
-* A **local web file** is a dependent file that lives in a reserved location in a local directory that is served via a local web server. Using a similar API, it will return a path to the asset as a URL via HTTP. The test should call `self.get_web_asset_path(file_name)` and the fully-qualified URL will be returned.
+* A **local web file** is a dependent file that lives in a reserved location in a local directory that is served via a local web server. If your test `tests/history/history_menu.py` wishes to access a file called `foo.jpg`, it would then be placed at `/iris/local_web/tests/history/history_menu/foo.jpg`. Using a similar API, it will return a path to the asset as a URL via HTTP. The test should call `self.get_web_asset_path(file_name)` and the fully-qualified URL will be returned.
 
 ## Which one should I use?
 
