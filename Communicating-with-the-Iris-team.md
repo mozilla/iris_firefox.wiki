@@ -4,7 +4,7 @@ If you have a bug report or wish to request a feature please [file a github issu
 
 For all other matters you can reach us
 * by email at [iris@mozilla.com](mailto:iris@mozilla.com)
-* in Slack at [#qa-automation](https://mozilla.slack.com/messages/C8U8VBWTU)
+* in Slack at [#qa-automation](https://mozilla.slack.com/messages/C8U8VBWTU) (Mozilla internal only)
 
 #### Want to get involved in the Iris project?
 Start by [reading our wiki](https://github.com/mozilla/iris/wiki/Contributions) and then email us at [iris@mozilla.com](mailto:iris@mozilla.com) if you have any questions.
