@@ -26,8 +26,8 @@ In case that multiple failures are encountered these steps should be followed:
 
 * Fill an issue for each encountered failure.
 * Determine if the failure is regarding to a `Firefox Bug` or a `Iris Bug` .
-* For the failing tests related to a `Firefox Bug` please set the `blocked_by` flag and for those that are related to a `Iris Bug` please set the `exclude` flag inside the Iris run. 
-* Fix the tests.
+* For the failing tests please set the `blocked_by` flag with a bug number for a `Firefox Bug` or if it's an `Iris Bug` set `blocked_by` to the corresponding Iris GitHub issue number.  Also please set the appropriate `exclude` flag inside the Iris run, the `exclude` flag will disabled the test in subsequent runs.
+* If the test is failing on Iris side, fix the tests. If the test is blocked by a Firefox bug,  we'll have to monitor the blocking bug progress.  Once the issue/bug is resolved,  re-enable the test case by removing the `exclude` flag from the test case.
 * Update the document after each failure is successfully fixed.
 
 
