@@ -14,7 +14,7 @@ Indeed sometimes this can help, but sometimes it can influence the results on di
 Code can be found in: https://github.com/mozilla/iris/blob/master/iris/api/core/util/image_remove_noise.py
 and https://github.com/mozilla/iris/blob/master/iris/api/core/util/ocr_search.py
 
-Even though I have not thoroughly tested Tesseract with our all our needs, I am optimistic with what Tesseract v4 new algorithm can bring.
+> Even though I have not thoroughly tested Tesseract with our all our needs, I am optimistic with what Tesseract v4 new algorithm can bring.
 
 * What are the exact failures from the OCR unit tests? Which lines are asserting false? If you have debug output, include it here.
 > I have fixed and re-enabled the OCR unit tests locally. I have tested them on all our platforms, and they are performing well, running without failures, without any differences between platforms. Couldn't see any issues  also in other tests.
