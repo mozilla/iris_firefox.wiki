@@ -40,6 +40,7 @@ Even though I have not thoroughly tested Tesseract with our all our needs, I am 
 
 * If we know what the problems are, what do we need to do to fix them? How long will it take?
 > I think this was a question asked before release Iris 1.0 and I think it is safe to say that we can now rewrite code and integrate Tesseract 4 in Iris 2.0. Because it would require more Tesseract OCR understanding and how it works to write better and clean text recognition code.
+Example of recently found issue: https://github.com/mozilla/iris/issues/1522
 
 * What are limitations on text recognition? Where does it fail, with regard to text formatting, color, size, font, etc.? Conversely, what conditions must exist where we can reliably extract text from a region?
 > One limitation would be regarding different complicated fonts, even in my tests, with more than one Italic and Bold font, it would have 90% accuracy.
