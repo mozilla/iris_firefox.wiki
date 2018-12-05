@@ -1,7 +1,7 @@
 ## System requirements
 
 * Supports [Mac](https://github.com/mozilla/iris/wiki/Setup#mac-instructions
-), [Windows 7/10](https://github.com/mozilla/iris/wiki/Setup#windows-7--windows-10-instructions
+), [Windows 7/10 (Professional)](https://github.com/mozilla/iris/wiki/Setup#windows-7--windows-10-instructions
 ) and [Ubuntu Linux 16.04](https://github.com/mozilla/iris/wiki/Setup#ubuntu-linux-instructions). 
      - All others are untested, and while they may work, they are not currently supported.
 * All instructions assume that Git is already installed.
