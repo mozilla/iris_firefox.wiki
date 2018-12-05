@@ -33,7 +33,7 @@ iris
 <hr>
 
 
-## Windows 7 / Windows 10 instructions:
+## Windows 7 / Windows 10 Professional instructions:
 
 **Note:**<br>
 Windows 7 requires [Powershell 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595) and the latest [.NET framework version 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653). In addition, please make sure you are using the default theme for the operating system, and not a custom theme such as "Aero," as this is not supported.
