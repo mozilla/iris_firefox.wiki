@@ -5,7 +5,7 @@
 ) and [Ubuntu Linux 16.04](https://github.com/mozilla/iris/wiki/Setup#ubuntu-linux-instructions). 
      - All others are untested, and while they may work, they are not currently supported.
 * All instructions assume that Git is already installed.
-* **Important:** when running Iris, make sure that no Firefox instances are open or visible, as these will interfere with Iris itself. Also, keep in mind that when Iris is running, it will be commanding all user input, so don't run it while you are actively working on something else.
+* **Important:** when running Iris, make sure that no Firefox instances are open or visible, including launcher/dock icons not present by default, as these will interfere with Iris itself. Also, keep in mind that when Iris is running, it will be commanding all user input, so don't run it while you are actively working on something else.
 
 <hr>
 
