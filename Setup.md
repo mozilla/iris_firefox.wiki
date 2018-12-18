@@ -23,7 +23,7 @@ cd iris
 ./bootstrap/bootstrap.sh
 ```
 4. **Restart** your Mac in order for certain libraries to be recognized.
-5. In Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
+5. In System Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
 6. Launch Iris.
 ```
 cd ~/iris
