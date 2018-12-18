@@ -1,9 +1,9 @@
-The `master` branch contains the latest stable version of the project. During the week, all check-ins are made to an intermediate branch called `dev`. On Fridays, we [merge](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process) `dev` to `master`, and cut a new `dev` branch from it. The `dev` branch is the only branch that is allowed to merge directly to `master`.
+The `master` branch contains the latest stable version of the project. During the week, all check-ins are made to an intermediate branch called `dev`. On Fridays, we [merge](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process) `dev` to `master`. The `dev` branch is the only branch that is allowed to merge directly to `master`.
 
 **Some other conventions:**<br>
 * All work in Iris is tracked via GitHub issues. No code is checked in without one. 
 * Each branch must be named for the issue that it addresses, e.g. `issue_250`. 
-* Requests for review - and code approvals - are done in the GitHub issue.
+* Requests for review - and code approvals - are done in the GitHub issue or the pull request.
 * Commit messages should be descriptive and follow proper spelling and grammar.
 
 ### Getting your code into Iris
@@ -34,7 +34,7 @@ Just as it sounds, revision means that the reviewer will, in addition to review,
 
 **Advantages to the revision process:**<br>
 * Code does not have to be perfect to be considered a submission.
-* Moves faster than the standard review process due to less iterations.
+* Moves faster than the standard review process due to less back-and-forth iterations.
 * Contributor can learn from a working example and improve.
 * Multiple people working on the same code motivates all parties to create the best result.
 
