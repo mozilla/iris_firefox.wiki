@@ -30,5 +30,5 @@ Iris follows fairly standard conventions with regard to code. The most obvious i
 * Comments are full sentences that begin with a capitalized word and end with a period
 * Error messages are also full sentences, as above
 * URLs must include protocol
-* Proper spelling, grammar, and punctuation
+* Proper spelling, grammar, and punctuation are enforced
 
