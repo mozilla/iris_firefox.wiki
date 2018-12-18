@@ -15,9 +15,9 @@ Iris follows fairly standard conventions with regard to code. The most obvious i
     * Use hash comments when documenting internal-only functions
     * Use triple-quote comments when documenting external functions, intended to be part of the API
 * Python file names
-  * lowercase
-  * underscores in place of spaces
-  * contain no other alphameric characters (aside from file extension)
+  * Lowercase
+  * Underscores in place of spaces
+  * Contain no other alphanumeric characters (aside from file extension)
 * Image file names
   * Similar to Python files, with [additional rules for PNGs](https://github.com/mozilla/iris/wiki/Creating-images#capturing-images)
 * JavaScript, bash, and other file types
