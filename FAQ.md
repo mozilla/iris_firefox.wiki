@@ -6,7 +6,7 @@ A: This is a term we use to describe a tool that interacts with its test subject
 
 **Q: Does Iris have a CI test environment?**<br>
 
-A: Currently, no. Because Iris uses a virtual screen and keyboard, this has proven to be a challenge with virtualized environments. We are actively working towards solving this problem, but we do not currently have a solution in place.
+A: Currently, a partial solution. Because Iris uses a virtual screen and keyboard, this has proven to be a challenge with virtualized environments. We are able to perform tests on the core code itself, but are not currently able to run all of the tests in the test suite.
 
 **Q: Why is Python written in Python 2 and not Python 3?**
 
@@ -14,7 +14,7 @@ A: The first iteration of this project was written on top of Sikuli's Jython API
 
 **Q: Can I use Iris to test other web browsers? Or other pieces of software?**
 
-A: While the underlying logic that drives Iris could be separated and used to build something like this, it was not built with that in mind. It is a Firefox test tool. 
+A: While the underlying logic that drives Iris could be separated and used to build something like this, it was not built with that in mind. It is currently a Firefox test tool. However, we are exploring this ability in the next version of Iris.
 
 **Q: Who uses Iris?**
 
