@@ -1,5 +1,5 @@
 ## Introduction
-Test case development in Iris is meant to be straight forward and simple.  With some basic Python skills and familiarizing yourself with the Iris test API's you can be automating test cases in short order. There are plenty of resources for learning the basics of Python. We won't cover that here. This document will help you find the internal Iris resources, explain best test case writing practices and show you pitfalls to avoid.  By the end of this guide, you should a good understanding of how to create solid automated test cases with Iris. 
+Test case development in Iris is meant to be straight forward and simple.  With some basic Python skills and familiarizing yourself with the Iris test API's you can be automating test cases in short order. There are plenty of resources for learning the basics of Python. We won't cover that here. This document will help you find the internal Iris resources, explain best test case writing practices and explain pitfalls to avoid.  By the end of this guide, you should have a good understanding of how to create solid automated test cases with Iris. 
 
 ----
 
@@ -7,12 +7,12 @@ Test case development in Iris is meant to be straight forward and simple.  With 
 Let's take a look at the basic structure of an Iris test case. We'll go into the details of each later.
 
 - Software License 
-- Import statements
-- Base test class (which includes):
+- Import Statements
+- Base Test Class (which includes):
    - Initialization function
-   - Setup function (optional)
-   - Run function
-   - Cleanup function (optional)
+   - Setup Function (optional)
+   - Run Function
+   - Cleanup Function (optional)
 
 ----
 
@@ -26,7 +26,7 @@ If you write code for any project, there is usually a software license required.
 ```
 
 ### Import Statements
-These statements give the test case access to the modules needed to do perform actions in a test case. The following import will generally give each test what it needs to work.  
+These statements give the test case access to the modules needed to perform actions in a test case. The following import will generally give each test what it needs to work.  
 
 ```python
 from iris.test_case import *
@@ -42,7 +42,7 @@ class Test(BaseTest):
 ```
 
 ### The Initialization Function
-Information provided in the initialization function is used to uniquely identify a test case and determine if and how the test cases should be run. The example below shows a test case for Firefox.
+Information provided in the initialization function is used to uniquely identify a test case and determine if and how the test cases should be run. The example below shows initialization for a Firefox test case.
 
 ```python
 def __init__(self):
@@ -163,7 +163,7 @@ navigate() is a function that handles typing a url in the awesomebar and going t
         assert_true(self, mozilla_page_assert, 'Mozilla page loaded successfully.')
 ```
 
-The above code, first checks that the Mozilla logo is loaded in the test page by using Iris' exist() function which searches for the pattern on screen for the given number of seconds (the second parameter of the function).  If the pattern is found with in the time then 'true' is returned to the variable. If the pattern is not found with in time, false is assigned to the variable.  The second line, the assert_true() function, checks the value of the variable. It reports a pass plus the quoted message if true or it reports a fail plus the message if the assert is false.
+The above code, first checks that the Mozilla logo is loaded in the test page by using Iris' exist() function. exists() searches for the pattern (first parameter) on screen for the given number of seconds (second parameter). If the pattern is found in time, then 'true' is returned to the variable. If the pattern is not found in time, false is assigned to the variable. The second line, the assert_true() function, checks the value of the variable. It reports pass plus the quoted message if true or it reports fail plus the message if the assert is false.
 
 Next, Step 3, we want to click the star-shaped button to bookmark the page.  One way to do this is
 ```python
@@ -175,7 +175,7 @@ Next, Step 3, we want to click the star-shaped button to bookmark the page.  One
             raise FindError('Bookmark star is not present on the page, aborting.')
 ```
 
-The wait() function is slightly different than exists() in that wait() only returns a true value. It otherwise throws and exception which must be handled. Thus the use of the try/except block with wait(). Besides that wait() looks for a pattern on screen for the given amount of time, just as exists() does. If wait() is true, then the message is logged via logger.debug and a click() is performed on the star button pattern.  If wait() doesn't find the pattern in time, the exception handler reports an error and the test is stopped.
+The wait() function is slightly different than exists() in that wait() only returns a true value. It otherwise throws an exception which must be handled. This requires the use of the try/except block with wait(). Besides that, wait() looks for a pattern on screen for the given amount of time, just as exists() does. If wait() is true, then the message is logged via logger.debug and a mouse click() is performed on the star button pattern.  If wait() doesn't find the pattern in time, the exception handler reports an error and the test is stopped.
 
 If the click is successful, then, per the test instructions, we have to check the results: - expected: On click, the star-shaped button changes its color to blue.
 So we use another pattern exists paired with an assert_true to verify the star is filled in blue.
@@ -185,7 +185,7 @@ So we use another pattern exists paired with an assert_true to verify the star i
         assert_true(self, page_bookmarked_assert, 'The page was successfully bookmarked via star button.')
 ```
 
-The pair of functions exists() and assert_true() is the bread and butter of test step confirmation in Iris.  As long as asserts report PASS the next steps of the test will be run.  As soon as an assert reports TRUE, Iris stops the current test, performs any teardown() if present, shuts down Firefox, then moves on to the next test.
+The pair of functions exists() and assert_true() is the bread and butter of test step confirmation in Iris.  As long as asserts report true the next steps of the test will be run.  As soon as an assert reports false, Iris stops the current test, performs any teardown() if present, shuts down Firefox, then moves on to the next test.
 
-You will likely have one or more exists/assert pairs per test case step. Multiple checks are often necessary to properly verify the state of the test case before moving on to another step.  Iris will only report one PASS/FAIL to the final test run results. As such, it doesn't matter if your test case has dozens of exists/assert pairs reporting along the way. Feel free to use them liberally to make your test solid as a rock.
+You will likely have one or more exists/assert pairs per test case step. Checks are also often necessary to properly verify the state of the test case before taking action.  Iris will only report one PASS/FAIL to the final test run results. As such, it doesn't matter if your test case has dozens of exists/assert pairs reporting along the way. Feel free to use them liberally to make your tests solid as a rock.
 
