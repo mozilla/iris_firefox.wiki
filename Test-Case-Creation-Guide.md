@@ -186,3 +186,8 @@ The pair of functions exists() and assert_true() is the bread and butter of test
 
 You will likely have one or more exists/assert pairs per test case step. Checks are also often necessary to properly verify the state of the test case before taking action.  Iris will only report one PASS/FAIL to the final test run results. As such, it doesn't matter if your test case has dozens of exists/assert pairs reporting along the way. Feel free to use them liberally to make your tests solid as a rock.
 
+----
+To be continued with:
+
+- Explanation of most common helpers
+- Description of common pitfalls we have encountered
