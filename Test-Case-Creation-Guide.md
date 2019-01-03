@@ -1,5 +1,5 @@
 ## Introduction
-Test case development in Iris is meant to be straight forward and simple.  With some basic Python skills and familiarizing yourself with the Iris test API's you can be automating test cases in short order. There are plenty of resources for learning the basics of Python. We won't cover that here. This document will help you find the internal Iris resources, explain best test case writing practices and explain pitfalls to avoid.  By the end of this guide, you should have a good understanding of how to create solid automated test cases with Iris. 
+Test case development in Iris is meant to be straight forward and simple.  With some basic Python skills and familiarizing yourself with the Iris test API's you can be automating test cases in short order. There are plenty of resources for learning the basics of Python. We won't cover that here. This document will help you find the internal Iris resources, explain best test case writing practices and describe pitfalls to avoid.  By the end of this guide, you should have a good understanding of how to create solid automated test cases with Iris. 
 
 ----
 
@@ -26,7 +26,7 @@ If you write code for any project, there is usually a software license required.
 ```
 
 ### Import Statements
-These statements give the test case access to the modules needed to perform actions in a test case. The following import will generally give each test what it needs to work.  
+The import statements give the test case access to the modules needed to perform actions in a test case. The following import will generally give each test what it needs to work.  
 
 ```python
 from iris.test_case import *
@@ -63,7 +63,7 @@ def __init__(self):
 - **self.blocked_by** is a bug or issue number the test is blocked by. (optional)
 
 ### The Setup Function 
-If you must use a non-default profile and/or make changes to application preferences prior to the test being run in earnest,  this is the place to do so. Otherwise, you may leave this out of your test.
+If you must use a non-default profile and/or make changes to application preferences prior to the test being run,  this is the place to do so. Otherwise, you may leave this out of your test.
 For example:
 
 ```python
@@ -88,29 +88,26 @@ def run(self):
 ```
 
 ### The Cleanup Function
-Usually cleanup isn't necessary because Iris refreshes the profile for each test.  However, there may be times when your test touches things outside of a profile, eg. the downloads directory,  in which case you'll want to ensure whatever this test case has done won't adversely affect any test case run after it.  Any cleanup code you put here will be run if your test passes or not.
+Usually cleanup isn't necessary because Iris refreshes the profile for each test.  However, there may be times when your test touches things outside of a profile, eg. the downloads directory. It is here, in the teardown() that you must ensure that whatever the current test case just did won't adversely affect any test cases run after it.  Any cleanup code you put here will be run if your test passes or not. For example, to cleanup the downloads folder:
 
 ```python
 def teardown(self):
     downloads_cleanup()
 ```
 
-
-That's the basic structure of a test case file.
-
 ----
 
 ## Iris Test Case Writing
-Now's take a look at the heart of a test case; the test instructions. Test case steps are essentially:
+Now let's take a look at the heart of a test case; the test instructions. Test case steps are essentially:
 - Do _something_
 - Verify if _something_ happened or not
 - Do _another thing_
 - Verify if _another thing_ happened or not
 and so forth and so on until all of the test steps have been completed.
 
-As humans, we do this without thinking about it.  To write Iris test cases, we ask that you take a moment to think about what it is you have to do to manually perform each test case step and then notice how your eyes verified what happened after each action.  
+To write Iris test cases, we ask that you take a moment to think about what it is you have to do to manually perform each test case step and even more importantly pay attention to how your eyes verified what happened after each action.  
 
-Let's look at a sample test to learn how to convert manual test case instructions into working Iris test step instructions for the run function.  First, the manual test case:
+Let's look at a sample test to learn how to convert manual test case instructions into working Iris test step instructions.  First, the manual test case:
 1. Launch Firefox.   
     - expected: Firefox is successfully launched.
 2. Open a website that's currently not in your Bookmarks list. 
@@ -118,7 +115,7 @@ Let's look at a sample test to learn how to convert manual test case instruction
 3. From the toolbar, click the star-shaped button. 
     - expected: On click, the star-shaped button changes its color to blue.
 
-We can ignore step 1.  Launch Firefox as that is taken care of by Iris at the start of each test case. 
+We can ignore step 1.  Launch Firefox, as that is taken care of by Iris at the start of each test case. 
 
 The code to execute steps 2 and 3 looks like:
 
