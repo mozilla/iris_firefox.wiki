@@ -1,5 +1,5 @@
 ## Introduction
-Test case development in Iris is meant to be straight forward and simple.  With some basic Python skills and familiarizing yourself with the Iris test API's you can be automating test cases in short order. There are plenty of resources for learning the basics of Python. We won't cover that here. This document will help you find the internal Iris resources, explain best test case writing practices and describe pitfalls to avoid.  By the end of this guide, you should have a good understanding of how to create solid automated test cases with Iris. 
+Test case development in Iris is meant to be straightforward and simple.  With some basic Python skills and familiarizing yourself with the Iris test APIs, you can be automating test cases in short order. There are plenty of resources for learning the basics of Python. We won't cover that here. This document will help you find the internal Iris resources, explain best practices and describe pitfalls to avoid.  By the end of this guide, you should have a good understanding of how to create solid automated test cases with Iris. 
 
 ----
 
@@ -88,7 +88,7 @@ def run(self):
 ```
 
 ### The Cleanup Function
-Usually cleanup isn't necessary because Iris refreshes the profile for each test.  However, there may be times when your test touches things outside of a profile, eg. the downloads directory. It is here, in the teardown() that you must ensure that whatever the current test case just did won't adversely affect any test cases run after it.  Any cleanup code you put here will be run if your test passes or not. For example, to cleanup the downloads folder:
+Usually cleanup isn't necessary because Iris refreshes the profile for each test.  However, there may be times when your test touches things outside of a profile, eg. the downloads directory. It is here, in the `teardown()` that you must ensure that whatever the current test case just did won't adversely affect any test cases run after it.  Any cleanup code you put here will be run if your test passes or not. For example, to cleanup the downloads folder:
 
 ```python
 def teardown(self):
@@ -98,14 +98,15 @@ def teardown(self):
 ----
 
 ## Iris Test Case Writing
-Now let's take a look at the heart of a test case; the test instructions. Test case steps are essentially:
+Now let's take a look at the heart of a test case: the test instructions. Test case steps are essentially:
 - Do _something_
 - Verify if _something_ happened or not
 - Do _another thing_
 - Verify if _another thing_ happened or not
-and so forth and so on until all of the test steps have been completed.
 
-To write Iris test cases, we ask that you take a moment to think about what it is you have to do to manually perform each test case step and even more importantly pay attention to how your eyes verified what happened after each action.  
+... and so forth and so on until all of the test steps have been completed.
+
+To write Iris test cases, we ask that you take a moment to think about what it is you have to do to manually perform each test case step, and even more importantly, pay attention to how your eyes verified what happened after each action.  
 
 Let's look at a sample test to learn how to convert manual test case instructions into working Iris test step instructions.  First, the manual test case:
 1. Launch Firefox.   
@@ -146,21 +147,21 @@ The first line
 ```python
         bookmark_button_pattern = LocationBar.STAR_BUTTON_UNSTARRED
 ```
-is a pattern declaration of a Firefox_UI class asset.  All pattern declarations should be done at the beginning of the run function.
+is a pattern declaration of a `Firefox_UI` class asset.  All pattern declarations should be done at the beginning of the `run` function.
 
 The browser is running.  Now, in step 2, we have to visit an un-bookmarked page.  Iris loads a clean profile by default, so a local test page will suffice.
 
 ```python
         navigate(LocalWeb.MOZILLA_TEST_SITE)
 ```
-navigate() is a function that handles typing a url in the awesomebar and going to the page. In this case, a local web page for a basic Mozilla themed test site. Then per the test case steps, we should ensure the page is correctly loaded.
+`navigate()` is a function that handles typing a URL in the awesomebar and going to the page. In this case, a local web page for a basic Mozilla-themed test site. Then, per the test case steps, we should ensure the page is correctly loaded.
 
 ```python
         mozilla_page_assert = exists(LocalWeb.MOZILLA_LOGO, 10)
         assert_true(self, mozilla_page_assert, 'Mozilla page loaded successfully.')
 ```
 
-The above code, first checks that the Mozilla logo is loaded in the test page by using Iris' exist() function. exists() searches for the pattern (first parameter) on screen for the given number of seconds (second parameter). If the pattern is found in time, then 'true' is returned to the variable. If the pattern is not found in time, false is assigned to the variable. The second line, the assert_true() function, checks the value of the variable. It reports pass plus the quoted message if true or it reports fail plus the message if the assert is false.
+The above code first checks that the Mozilla logo is loaded in the test page by using Iris' `exist()` function. `exists()` searches for the pattern (first parameter) on screen for the given number of seconds (second parameter). If the pattern is found in time, then `True` is returned to the variable. If the pattern is not found in time, `False` is assigned to the variable. The second line, the `assert_true()` function, checks the value of the variable. It reports "pass" plus the quoted message if true, or it reports "fail" plus the message if the assert is false.
 
 Next, Step 3, we want to click the star-shaped button to bookmark the page.  One way to do this is
 ```python
@@ -172,19 +173,21 @@ Next, Step 3, we want to click the star-shaped button to bookmark the page.  One
             raise FindError('Bookmark star is not present on the page, aborting.')
 ```
 
-The wait() function is slightly different than exists() in that wait() only returns a true value. It otherwise throws an exception which must be handled. This requires the use of the try/except block with wait(). Besides that, wait() looks for a pattern on screen for the given amount of time, just as exists() does. If wait() is true, then the message is logged via logger.debug and a mouse click() is performed on the star button pattern.  If wait() doesn't find the pattern in time, the exception handler reports an error and the test is stopped.
+The `wait()` function is slightly different than `exists()` in that `wait()` only returns a `True` value. It otherwise throws an exception which must be handled. This requires the use of the `try/except` block with `wait()`. Besides that, `wait()` looks for a pattern on screen for the given amount of time, just as `exists()` does. If `wait()` is true, then the message is logged via `logger.debug` and a mouse `click()` is performed on the star button pattern.  If `wait()` doesn't find the pattern in time, the exception handler reports an error and the test is stopped.
 
-If the click is successful, then, per the test instructions, we have to check the results: - expected: On click, the star-shaped button changes its color to blue.
-So we use another pattern exists paired with an assert_true to verify the star is filled in blue.
+If the click is successful, then - per the test instructions - we have to check the results: 
+    - expected: On click, the star-shaped button changes its color to blue.
+
+So we use another pattern `exists` paired with an `assert_true` to verify the star is filled in blue.
 
 ```python
         page_bookmarked_assert = exists(Bookmarks.StarDialog.NEW_BOOKMARK, 10)
         assert_true(self, page_bookmarked_assert, 'The page was successfully bookmarked via star button.')
 ```
 
-The pair of functions exists() and assert_true() is the bread and butter of test step confirmation in Iris.  As long as asserts report true the next steps of the test will be run.  As soon as an assert reports false, Iris stops the current test, performs any teardown() if present, shuts down Firefox, then moves on to the next test.
+The pair of functions `exists()` and `assert_true()` is the bread and butter of test step confirmation in Iris.  As long as asserts report `True` the next steps of the test will be run.  As soon as an assert reports `False`, Iris stops the current test, performs any `teardown()` if present, shuts down Firefox, then moves on to the next test.
 
-You will likely have one or more exists/assert pairs per test case step. Checks are also often necessary to properly verify the state of the test case before taking action.  Iris will only report one PASS/FAIL to the final test run results. As such, it doesn't matter if your test case has dozens of exists/assert pairs reporting along the way. Feel free to use them liberally to make your tests solid as a rock.
+You will likely have one or more `exists/assert` pairs per test case step. Checks are also often necessary to properly verify the state of the test case before taking action.  Iris will only report one pass/fail to the final test run results. As such, it doesn't matter if your test case has dozens of `exists/assert` pairs reporting along the way. Feel free to use them liberally to make your tests solid as a rock.
 
 ----
 To be continued with:
