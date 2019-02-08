@@ -16,7 +16,7 @@
 
 **Contributing to Iris**
 * [Contributors](https://github.com/mozilla/iris/wiki/Contributions) 
-* Creating a test case
+* [Creating a test case](https://github.com/mozilla/iris/wiki/Test-Case-Creation-Guide)
   * [Using external assets](https://github.com/mozilla/iris/wiki/Using-external-assets-in-an-Iris-test-case)
 * Developer requirements
 * [Creating images](https://github.com/mozilla/iris/wiki/Creating-images)
