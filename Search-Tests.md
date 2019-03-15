@@ -34,4 +34,4 @@ Note:  When the default_search_code_google test is run against en-US, Iris will 
 Iris supports testing on all update channels including the staging channels.  One exception is esr; Iris will not support esr until Fx68 is merged to that channel. 
 
 ### Status of test case automation development
-Each of the search code critical tests can be run in Iris now.  The remaining tests in the search functionality test suite will be completed by 20190322. (4 of 27 tests remain to be automated as of 20190314)
+Each of the search code critical tests can be run in Iris now.  The remaining tests in the search functionality test suite will be completed by 20190322. (3 of 27 tests remain to be automated as of 20190315)
