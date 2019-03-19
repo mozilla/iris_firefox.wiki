@@ -26,7 +26,7 @@ It is, of course, possible to run the search code tests without depending on the
 ### Supported locales
 Per the [Search - Release testing requirements](https://docs.google.com/document/d/1N3I8uWPKxudN8uIbeI2-vnP1qQdO1OolZNVypleV9DQ/edit#heading=h.cmrooe1s8cb9), Iris supports the following regions for search code testing:
 * P1: United States (en-US), Germany (de), France (fr), Poland (pl) and Russia (ru)
-* P2: Brazila (br), India (in), Japan (ja), Spain (es-ES), United Kingdom (en-GB), Indonesia (id) and Canada (ca)
+* P2: Brazil (br), India (in), Japan (ja), Spain (es-ES), United Kingdom (en-GB), Indonesia (id) and Canada (ca)
 
 Note:  When the default_search_code_google test is run against en-US, Iris will run the search code checks against en-US, ca (Canada), id (Indonesia) and in (India)  as these regions primarily use Firefox en-US build.
 
@@ -34,4 +34,4 @@ Note:  When the default_search_code_google test is run against en-US, Iris will 
 Iris supports testing on all update channels including the staging channels.  One exception is esr; Iris will not support esr until Fx68 is merged to that channel. 
 
 ### Status of test case automation development
-Each of the search code critical tests can be run in Iris now.  The remaining tests in the search functionality test suite will be completed by 20190322. (3 of 27 tests remain to be automated as of 20190315)
+Each of the search code critical tests can be run in Iris now.  The remaining tests in the search functionality test suite are complete as of 20190320. They will be merged to the Iris master branch on 20190322. 
