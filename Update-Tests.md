@@ -60,3 +60,26 @@ The first example runs the manual update test with the beta build Firefox 55.0b3
 The second example runs the background update test using the release build of Firefox 60.0, Japanese locale.
 
 Once again, the `-o` flag must be added to run these tests.
+
+## **Running the update tests for a batch of builds**
+In the `tools` folder you will find a bash script for running a update tests against multiple builds. 
+
+The script is designed to meet the requirements of the Release QA Firefox sign-off process and therefore defaults to running the `manual update` and `background update` plus the `default search code` tests for each `locale`:`version` pairing specified.
+
+It should be noted that some of the default search code tests will be skipped depending on the locale/region.
+
+**Usage:**
+```
+./tools/run_update_suite.sh:
+
+    -l | --locales=comma separated list of locales to test [eg. en-US,fr,de,etc]
+    -v | --versions=comma separated list of versions to test [eg. 64.0b10,65.0,etc]
+    -u | --channel=update channel to test [release,beta,beta-cdntest,etc]
+    -t | --tests=comma separated list of additional tests/test-groups to run [eg. clear_recent_history,bookmarks,etc.]
+```
+
+**Example:**
+```
+./tools/run_update_suite.sh --locales=en-US,fr,de --versions=64.0b10,65.0b11,63.0b5 --channel=beta-cdntest --tests=clear_all_history
+```
+The above example will test `64.0b10 en-US`, `65.0b11 fr`, and `63.0b5 de` updates on the `beta-cdntest` channel, running the `clear_all_history` test after the update and search code tests have been performed.
