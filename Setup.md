@@ -65,7 +65,7 @@ iris
 <hr>
 
 ## Ubuntu Linux instructions:
-
+0. Follow instructions below for disabling Keyring.
 1. Open Settings > Displays > "Scale for Menu and Title bars:" and verify that it is set to 1.
 2. Launch the terminal and run the following commands.
 ```
