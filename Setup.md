@@ -96,9 +96,9 @@ You can use any IDE that you are comfortable with, but we recommend [PyCharm](ht
 
 <hr>
 
-## Disable System Keyrin
+## Disable System Keyring
 
-Some tests covering the saving credentials functionality may prompt to enter Keyring password. 
+Some tests covering the save credentials functionality may prompt to enter Keyring password. 
 ![keyring linux](https://farm9.staticflickr.com/8787/16716456754_309c39513c_o.png)
 
 In order to avoid this dialog in test runs. You must switch Keyring password off manually with your user password. 
