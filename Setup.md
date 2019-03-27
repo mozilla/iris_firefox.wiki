@@ -93,3 +93,23 @@ If you have never used Sikuli, it is highly encouraged to visit their [site](htt
 ## Optional: PyCharm IDE
 
 You can use any IDE that you are comfortable with, but we recommend [PyCharm](https://www.jetbrains.com/pycharm/). 
+
+<hr>
+
+## System setup for certain test cases
+
+### Test cases with saving credentials functionality
+
+For test cases covering saving credentials functionality, you may be asked enter Keyring password. 
+![keyring linux](https://farm9.staticflickr.com/8787/16716456754_309c39513c_o.png)
+
+You will have to switch Keyring password off once manually with your user password. 
+
+To do this follow: 
+
+1. On the Password and Keys panel, right-click on the "Default keyring," and choose "Change Password."
+![linux keyring](https://farm8.staticflickr.com/7740/17159959750_ba5b675b00_b.jpg)
+
+2. Leave new password blanc 
+
+From now on, you won't be prompted to unlock the default keyring.
