@@ -19,3 +19,16 @@ A: While the underlying logic that drives Iris could be separated and used to bu
 **Q: Who uses Iris?**
 
 A: Iris is intended for use within QA teams at Mozilla as a stand-alone tool, to automate tests that are currently being performed manually. 
+
+**Q: What configurations does Iris support?**
+
+A: In theory Iris should be able to run on any Firefox version and locale, however the Iris team is limited in what it can support officially.
+
+|           | Functional Tests | Update Tests |
+|-----------|------------------|--------------|
+| Platforms | Windows 7, Windows 10, Mac OS 10.13, Ubuntu 16.04 | Windows 7, Windows 10, Mac OS 10.13, Ubuntu 16.04 |
+| Locales   | en-US | ar de en-GB en-US es-ES fr it ja ko pl pt-BR pt-PT ro ru tr vi  | 
+| Versions  | 60+ | Updates From: 56.0b3+ Update To: 60+ |
+
+
+
