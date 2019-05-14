@@ -44,11 +44,11 @@ From time to time you may see test failures, this is to be expected. However not
 3. For any tests that still fail, report the issue in Github and run the test manually (the test should be skipped until it can be fixed)
 4. For any tests that still fail manually, report the issue in Bugzilla (you've likely found a Firefox bug)
 
-**Note**: When filing an issue be sure to include: 
+When filing an issue be sure to include: 
 * a log file containing the output of the testrun
 * system information including platform, Firefox version, and locale
 * iris command you were running
 
-**Note**: If you see a massive amount of recurring failures please just file a single issue.
+If you see a massive amount of recurring failures please just file a single issue.
 
 **If ever in doubt, please either [email us](mailto:ahughes@mozilla.com,twalker@mozilla.com) or find us in the [#qa-automation](https://mozilla.slack.com/messages/C8U8VBWTU) channel on mozilla.slack.com**
