@@ -51,4 +51,6 @@ When filing an issue be sure to include:
 
 If you see a massive amount of recurring failures please just file a single issue.
 
+If your issue impacts a specific [project](https://github.com/mozilla/iris/projects) (eg. Deploy: Release QA) please make sure you tag that project. 
+
 **If ever in doubt, please either [email us](mailto:ahughes@mozilla.com,twalker@mozilla.com) or find us in the [#qa-automation](https://mozilla.slack.com/messages/C8U8VBWTU) channel on mozilla.slack.com**
