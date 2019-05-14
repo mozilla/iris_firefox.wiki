@@ -49,4 +49,12 @@ Updates on the Whats New Page (WNP) are run only on RC builds and Dot Releases. 
 
 * **Locales**: tested to ensure they receive the WNP or not, depending on the specification
 * **Conditions**:
-  * en-US build, not signed in to Firefox Account - shows a page like [this](https://user-images.githubusercontent.com/205591/44817612-dadc8b00-ab9a-11e8-9256-80174a3c640c.png)
+  * en-US build, not signed in to Firefox Account > [Pocket signup page](https://user-images.githubusercontent.com/205591/44817612-dadc8b00-ab9a-11e8-9256-80174a3c640c.png)
+  * l10n build, not signed in to Firefox Account > [FxA signup page](https://user-images.githubusercontent.com/205591/44820933-fe5a0280-aba7-11e8-9bf5-e766df722c42.png)
+  * Signed in to Firefox Account
+    * No mobile device sync'd
+      * Send To widget [supported locale](https://github.com/mozilla/bedrock/blob/master/bedrock/settings/base.py#L1214) > [sendto widget page](https://user-images.githubusercontent.com/205591/44810419-83342480-ab86-11e8-8a3f-bb694ff430e7.png)
+      * Send To widget **not** supported > [QR code page](https://user-images.githubusercontent.com/205591/44810453-9515c780-ab86-11e8-9711-8fc5a5e0444f.png)
+    * Mobile device sync'd
+      * Send To widget [supported locale](https://github.com/mozilla/bedrock/blob/master/bedrock/settings/base.py#L1214) > [Send To widget page](https://user-images.githubusercontent.com/205591/44810476-a232b680-ab86-11e8-82d3-05b059780332.png)
+      * Send To widget **not** supported > [QR code page](https://user-images.githubusercontent.com/205591/44810489-af4fa580-ab86-11e8-9ff5-bb7454231323.png)
