@@ -33,3 +33,22 @@ iris [args]
 ### **Iris and virtualized environments**
    * Iris may be used in a desktop virtual machine, such as VMware or VirtualBox. However, due to various issues with screen resolution, video drivers, key handling, and font sizes, the behavior can be unpredictable. It is not recommended for this reason. However, we are exploring solutions, and when we establish a standard configuration, we will provide details.
    * Iris is not currently able to be used in other types of virtualized environments, such as Docker images or some CI systems, due to issues with virtual screens and keyboards. If you are able to make this work, please [get in touch](https://github.com/mozilla/iris/wiki/Contributions) and share your success story.
+
+<hr>
+
+### **Dealing with test failures**
+From time to time you may see test failures, this is to be expected. However not all the time will these tests failures be legitimate (we call these *false negatives*). Please follow this workflow when dealing with test failures.
+
+1. Make note of the tests that failed on the first run through (saving the log is recommended)
+2. Trigger another testrun with just the tests that failed (-o flag from the command line)
+3. For any tests that still fail, report the issue in Github and run the test manually (the test should be skipped until it can be fixed)
+4. For any tests that still fail manually, report the issue in Bugzilla (you've likely found a Firefox bug)
+
+**Note**: When filing an issue be sure to include: 
+* a log file containing the output of the testrun
+* system information including platform, Firefox version, and locale
+* iris command you were running
+
+**Note**: If you see a massive amount of recurring failures please just file a single issue.
+
+**If ever in doubt, please either [email us](mailto:ahughes@mozilla.com,twalker@mozilla.com) or find us in the [#qa-automation](https://mozilla.slack.com/messages/C8U8VBWTU) channel on mozilla.slack.com**
