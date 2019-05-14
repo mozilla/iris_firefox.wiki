@@ -30,4 +30,4 @@
 * [Monitoring nightly test runs](https://github.com/mozilla/iris/wiki/Monitoring-Cron-Jobs)
 
 **Release QA Team Workflow**
-* [Test Coverage Requirements](https://github.com/mozilla/iris/wiki/Release-QA-Requirements)
+* [Update Testing Requirements](https://github.com/mozilla/iris/wiki/Release-QA:-Update-Testing-Requirements)
