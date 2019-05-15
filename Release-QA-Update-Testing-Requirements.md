@@ -1,9 +1,4 @@
 ## Update Testing Workflow
-### Coverage Matrix
-| Condition | Release | Beta | DevEdition | ESR |
-|-|-|-|-|-|
-| **Locales** <td colspan=4> ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
-
 ### Platforms
 | Operating System      | CPU Architecture | Build Architecture |
 |-----------------------|------------------|--------------------|
