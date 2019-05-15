@@ -1,13 +1,14 @@
 ## Update Testing Workflow
 ### Platforms
-| Operating System      | CPU Architecture | Build Architecture |
-|-----------------------|------------------|--------------------|
-| Windows 10            | 64-bit           | 64-bit             | 
-| Windows 7             | 64-bit           | 32-bit             |
-| Mac OS 10.13          | 64-bit           | 64-bit             |
-| Ubuntu LTS            | 64-bit           | 64-bit             |
+| Operating System      | Architecture | Build |
+|-----------------------|--------------|-------|
+| Windows 10            | 64-bit       | 64-bit| 
+| Windows 7             | 64-bit       | 32-bit|
+| Mac OS 10.13          | 64-bit       | 64-bit|
+| Ubuntu LTS            | 64-bit       | 64-bit|
+| Windows XP/Vista¹      | 32-bit       | 32-bit|
 
-*Windows XP & Vista are still utilized for ESR52*
+¹ *Windows XP & Vista are still utilized for ESR52*
 
 ### Reporting
 Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
