@@ -70,6 +70,17 @@ A *watershed* defines an intermediate version that earlier versions of Firefox m
 * **Linux**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
 
 ## Beta
+### Versions
+* ```<= 56.0b2``` ⭢ ```56.0b3``` ⭢ ```latest``` on all platforms
+* ```>= 56.0b3``` ⭢ ```latest``` on all platforms
+
+### Locales
+* Tier 1: ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
+
+### Update Channels
+There are two update channels used to verify Beta build updates.
+* Staging: ```beta-cdntest```
+* Production: ```beta```
 
 ## Developer Edition
 ### Versions
