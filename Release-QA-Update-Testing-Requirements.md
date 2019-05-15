@@ -28,11 +28,12 @@ There are three update channels used to verify release build updates.
 * **Production**: ```release```
 
 ### Watershed Versions
-A *watershed* defines an intermediate version that earlier versions of Firefox must update to before receiving the latest update. For release, the following represents the conditions that must be tested.
+A *watershed* defines an intermediate version that earlier versions of Firefox must update to before receiving the latest update. 
 
-* **Windows**: Firefox 55.* or earlier watershed to ```56.0``` before updating to latest
-* **Mac OS**: Firefox 55.* or earlier watershed to ```57.0.4``` before updating to latest
-* **Linux**: Firefox 55.* or earlier watershed to ```57.0.4``` before updating to latest
+For release, the following watershed versions exist:
+* **Windows**: Firefox 55.* or earlier should update to Firefox 56 before updating to the latest version
+* **Mac OS**: Firefox 55.* or earlier should update to Firefox 57.0.4 before updating to the latest version
+* **Linux**: Firefox 55.* or earlier should update to Firefox 57.0.4 before updating to the latest version
 
 ### Whats New Page
 Any given release may receive a Whats New Page as defined in a release-specific bugzilla report and must be tested for the following conditions. Builds/locales not specified must also be tested to ensure the What's New Page does not appear.
