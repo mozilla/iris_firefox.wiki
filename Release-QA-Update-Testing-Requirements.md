@@ -55,18 +55,15 @@ Any given release may receive a Whats New Page as defined in a release-specific 
 All ESR releases including regularly scheduled releases, point-releases, and chemspills must be tested.
 
 ### Locales
-The following Tier 1 locales should be tested every time:
-* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
+```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
 
 ### Update Channels
-There are three update channels used to verify ESR build updates.
 * **Pre-Staging**: ```esr-localtest```
 * **Staging**: ```esr-cdntest```
 * **Production**: ```esr```
 
 ### Watershed Versions
 A *watershed* defines an intermediate version that earlier versions of Firefox must update to before receiving the latest update. For ESR, the following represents the conditions that must be tested.
-
 * **Windows XP/Vista**: Firefox ESR 45.* or earlier update to ```ESR 52``` and display a [KB article](https://support.mozilla.org/en-US/kb/end-support-windows-xp-and-vista) explaining end-of-life.
 * **Windows 10**: Firefox ESR 45.* or earlier should update to ```ESR 52``` before updating to latest
 * **Windows 7**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
