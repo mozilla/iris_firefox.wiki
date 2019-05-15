@@ -123,3 +123,32 @@ Once update tests are completed a sign-off email is sent to the release sign-off
 
 For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
 
+## Functional Tests used for Manual Testing
+* Media playback & support
+* New Tab page / Activity Stream
+* Plugin compatibility & support
+* Crash reporting
+* Session restore
+* Printing
+* Graphics compatibility & support
+* Download manager
+* Search
+* Build installation & uninstallation
+* Awesomebar & indicators
+* Profile support & compatibility
+* WebExtensions compatibility & support
+* Content scroll, zoom & drag support
+* Safe browsing
+* Private browsing
+* Geolocation
+* In-browser PDF support
+* Image compatibility & support
+* Default & custom theme support
+* File system interaction
+* Data migration
+* Privacy
+* Bookmarks
+* Browsing History
+* Password manager & form autofill
+* Toolbars & window controls
+
