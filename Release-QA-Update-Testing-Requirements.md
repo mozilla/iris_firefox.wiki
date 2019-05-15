@@ -59,3 +59,6 @@ Updates on the Whats New Page (WNP) are run only on RC builds and Dot Releases. 
     * Mobile device sync'd
       * Send To widget [supported locale](https://github.com/mozilla/bedrock/blob/master/bedrock/settings/base.py#L1214) > [Send To widget page](https://user-images.githubusercontent.com/205591/44810476-a232b680-ab86-11e8-82d3-05b059780332.png)
       * Send To widget **not** supported > [QR code page](https://user-images.githubusercontent.com/205591/44810489-af4fa580-ab86-11e8-9ff5-bb7454231323.png)
+
+### Nightly
+Updates for Nightly are not currently tested on a regular basis.
