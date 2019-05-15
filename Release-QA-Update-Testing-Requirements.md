@@ -1,4 +1,20 @@
-## Update Testing Workflow
+## Release
+All releases including regularly scheduled releases, point-releases, and chemspills must be tested.
+### Locales
+The following locales are considered tier-1 and should be tested on all releases:
+* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
+
+### Update Channels
+There are three update channels used to verify release build updates.
+* **Pre-Staging**: ```release-localtest```
+* **Staging**: ```release-cdntest```
+* **Production**: ```release```
+
+### Versions
+* ```<= 55.*``` ⭢ ```56.0``` ⭢ ```latest``` on Windows
+* ```<= 55.*``` ⭢ ```57.0.4``` ⭢ ```latest``` on Mac OS and Linux
+* ```>= 56.*``` ⭢ ```latest``` on all platforms
+
 ### Tests
 * **Manual**: verifies a manual check for updates works
 * **Background**: verifies an automated update in the background works, requires modified user.js file
@@ -18,23 +34,6 @@
 Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
 
 For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
-
-## Release
-All releases including regularly scheduled releases, point-releases, and chemspills must be tested.
-### Locales
-The following locales are considered tier-1 and should be tested on all releases:
-* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
-
-### Update Channels
-There are three update channels used to verify release build updates.
-* **Pre-Staging**: ```release-localtest```
-* **Staging**: ```release-cdntest```
-* **Production**: ```release```
-
-### Versions
-* ```<= 55.*``` ⭢ ```56.0``` ⭢ ```latest``` on Windows
-* ```<= 55.*``` ⭢ ```57.0.4``` ⭢ ```latest``` on Mac OS and Linux
-* ```>= 56.*``` ⭢ ```latest``` on all platforms
 
 ### Whats New Page
 Any given release may receive a Whats New Page as defined in a release-specific bugzilla report and must be tested for the following conditions. Builds/locales not specified must also be tested to ensure the What's New Page does not appear.
@@ -70,6 +69,26 @@ A *watershed* defines an intermediate version that earlier versions of Firefox m
 * **Mac OS**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
 * **Linux**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
 
+### Tests
+* **Manual**: verifies a manual check for updates works
+* **Background**: verifies an automated update in the background works, requires modified user.js file
+
+### Platforms
+| Operating System      | Architecture | Build |
+|-----------------------|--------------|-------|
+| Windows 10            | 64-bit       | 64-bit| 
+| Windows 7             | 64-bit       | 32-bit|
+| Mac OS 10.13          | 64-bit       | 64-bit|
+| Ubuntu LTS            | 64-bit       | 64-bit|
+| Windows XP/Vista¹     | 32-bit       | 32-bit|
+
+¹ *Windows XP & Vista are still utilized for ESR52*
+
+### Reporting
+Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
+
+For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
+
 ## Beta
 ### Versions
 * ```<= 56.0b2``` ⭢ ```56.0b3``` ⭢ ```latest``` on all platforms
@@ -94,6 +113,26 @@ A *watershed* defines an intermediate version that earlier versions of Firefox m
 There are two update channels used to verify Developer Edition build updates.
 * Staging: ```aurora-cdntest```
 * Production: ```aurora```
+
+### Tests
+* **Manual**: verifies a manual check for updates works
+* **Background**: verifies an automated update in the background works, requires modified user.js file
+
+### Platforms
+| Operating System      | Architecture | Build |
+|-----------------------|--------------|-------|
+| Windows 10            | 64-bit       | 64-bit| 
+| Windows 7             | 64-bit       | 32-bit|
+| Mac OS 10.13          | 64-bit       | 64-bit|
+| Ubuntu LTS            | 64-bit       | 64-bit|
+| Windows XP/Vista¹     | 32-bit       | 32-bit|
+
+¹ *Windows XP & Vista are still utilized for ESR52*
+
+### Reporting
+Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
+
+For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
 
 ## Nightly
 Updates for Nightly are not currently tested on a regular basis.
