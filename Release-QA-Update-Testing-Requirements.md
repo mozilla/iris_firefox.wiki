@@ -1,41 +1,109 @@
-## Release
-All releases including regularly scheduled releases, point-releases, and chemspills must be tested.
-### Locales
-The following locales are considered tier-1 and should be tested on all releases:
-* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
+## Coverage Requirements
+### Release
+<table>
+<tr>
+<td><b>Channels</b></td>
+<td>release-localtest, release-cdntest, release</td>
+</tr>
+<tr>
+<td><b>Locales</b></td>
+<td>ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN</td>
+</tr>
+<tr>
+<td><b>Versions</b></td>
+<td><= 55.* ⭢ 56.0 ⭢ latest on Windows<br><= 55.* ⭢ 57.0.4 ⭢ latest on Mac OS and Linux<br>>= 56.* ⭢ latest on all platforms</td>
+</tr>
+<tr>
+<td><b>Platforms</b></td>
+<td>Windows 10<br>Windows 7<br>Mac OS 10.13<br>Ubuntu 16.04 LTS</td>
+</tr>
+<tr>
+<td><b>Tests</b></td>
+<td>manual update<br>background update<br>what's new page</td>
+</tr>
+</table>
 
-### Update Channels
-There are three update channels used to verify release build updates.
-* **Pre-Staging**: ```release-localtest```
-* **Staging**: ```release-cdntest```
-* **Production**: ```release```
+### Beta
+<table>
+<tr>
+<td><b>Channels</b></td>
+<td>beta-cdntest, beta</td>
+</tr>
+<tr>
+<td><b>Locales</b></td>
+<td>ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN</td>
+</tr>
+<tr>
+<td><b>Versions</b></td>
+<td><= 56.0b2 ⭢ 56.0b3 ⭢ latest<br>>= 56.0b3 ⭢ latest</td>
+</tr>
+<tr>
+<td><b>Platforms</b></td>
+<td>Windows 10<br>Windows 7<br>Mac OS 10.13<br>Ubuntu 16.04 LTS</td>
+</tr>
+<tr>
+<td><b>Tests</b></td>
+<td>manual update<br>background update</td>
+</tr>
+</table>
 
-### Versions
-* ```<= 55.*``` ⭢ ```56.0``` ⭢ ```latest``` on Windows
-* ```<= 55.*``` ⭢ ```57.0.4``` ⭢ ```latest``` on Mac OS and Linux
-* ```>= 56.*``` ⭢ ```latest``` on all platforms
+### Developer Edition
+<table>
+<tr>
+<td><b>Channels</b></td>
+<td>aurora-cdntest, aurora</td>
+</tr>
+<tr>
+<td><b>Locales</b></td>
+<td>ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN</td>
+</tr>
+<tr>
+<td><b>Versions</b></td>
+<td><= 56.0b2 ⭢ 56.0b3 ⭢ latest<br>>= 56.0b3 ⭢ latest</td>
+</tr>
+<tr>
+<td><b>Platforms</b></td>
+<td>Windows 10<br>Windows 7<br>Mac OS 10.13<br>Ubuntu 16.04 LTS</td>
+</tr>
+<tr>
+<td><b>Tests</b></td>
+<td>manual update<br>background update</td>
+</tr>
+</table>
 
-### Tests
-* **Manual**: verifies a manual check for updates works
-* **Background**: verifies an automated update in the background works, requires modified user.js file
+### ESR
+<table>
+<tr>
+<td><b>Channels</b></td>
+<td>esr-localtest, esr-cdntest, esr</td>
+</tr>
+<tr>
+<td><b>Locales</b></td>
+<td>ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN</td>
+</tr>
+<tr>
+<td><b>Versions</b></td>
+<td><= ESR 45 ⭢ ESR 52 ⭢ latest<br><= ESR 45 ⭢ ESR 52 (Windows XP/Vista only)<br>>= ESR 52 ⭢ latest</td>
+</tr>
+<tr>
+<td><b>Platforms</b></td>
+<td>Windows 10<br>Windows 7<br>Mac OS 10.13<br>Ubuntu 16.04 LTS<br>Windows XP/Vista (ESR <=52 only)</td>
+</tr>
+<tr>
+<td><b>Tests</b></td>
+<td>manual update<br>background update<br>Windows XP/Vista EOL</td>
+</tr>
+</table>
 
-### Platforms
-| Operating System      | Architecture | Build |
-|-----------------------|--------------|-------|
-| Windows 10            | 64-bit       | 64-bit| 
-| Windows 7             | 64-bit       | 32-bit|
-| Mac OS 10.13          | 64-bit       | 64-bit|
-| Ubuntu LTS            | 64-bit       | 64-bit|
-| Windows XP/Vista¹     | 32-bit       | 32-bit|
+### Nightly
+Updates for Nightly are not currently tested on a regular basis.
 
-¹ *Windows XP & Vista are still utilized for ESR52*
+## Windows XP/Vista EOL
+Firefox ESR 52 is the end of the line for users on Windows XP and Windows Vista.
+* ESR <= 45 should update to ESR 52 and present the Windows XP/Vista EOL [KB article](https://support.mozilla.org/en-US/kb/end-support-windows-xp-and-vista)
+* ESR 52 should not update further on Windows XP and Vista
 
-### Reporting
-Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
-
-For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
-
-### Whats New Page
+## Whats New Page
 Any given release may receive a Whats New Page as defined in a release-specific bugzilla report and must be tested for the following conditions. Builds/locales not specified must also be tested to ensure the What's New Page does not appear.
 
 | Firefox Account | Build | Sync'd Mobile Device | Send-to Widget Support¹ | What's New Page² |
@@ -50,89 +118,8 @@ Any given release may receive a Whats New Page as defined in a release-specific 
 ¹ *Send-to Widget support varies release to release as defined in [bedrock/settings/base.py](https://github.com/mozilla/bedrock/blob/master/bedrock/settings/base.py#L1214)*<br>
 ² *What's New Page support varies release to release as defined in a release-specific bug*
 
-## Enterprise Support Release
-All ESR releases including regularly scheduled releases, point-releases, and chemspills must be tested.
-
-### Locales
-```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
-
-### Update Channels
-* **Pre-Staging**: ```esr-localtest```
-* **Staging**: ```esr-cdntest```
-* **Production**: ```esr```
-
-### Watershed Versions
-A *watershed* defines an intermediate version that earlier versions of Firefox must update to before receiving the latest update. For ESR, the following represents the conditions that must be tested.
-* **Windows XP/Vista**: Firefox ESR 45.* or earlier update to ```ESR 52``` and display a [KB article](https://support.mozilla.org/en-US/kb/end-support-windows-xp-and-vista) explaining end-of-life.
-* **Windows 10**: Firefox ESR 45.* or earlier should update to ```ESR 52``` before updating to latest
-* **Windows 7**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
-* **Mac OS**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
-* **Linux**: Firefox ESR 45.* or earlier watershed to ```ESR 52``` before updating to latest
-
-### Tests
-* **Manual**: verifies a manual check for updates works
-* **Background**: verifies an automated update in the background works, requires modified user.js file
-
-### Platforms
-| Operating System      | Architecture | Build |
-|-----------------------|--------------|-------|
-| Windows 10            | 64-bit       | 64-bit| 
-| Windows 7             | 64-bit       | 32-bit|
-| Mac OS 10.13          | 64-bit       | 64-bit|
-| Ubuntu LTS            | 64-bit       | 64-bit|
-| Windows XP/Vista¹     | 32-bit       | 32-bit|
-
-¹ *Windows XP & Vista are still utilized for ESR52*
-
-### Reporting
+## Reporting
 Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
 
 For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
 
-## Beta
-### Versions
-* ```<= 56.0b2``` ⭢ ```56.0b3``` ⭢ ```latest``` on all platforms
-* ```>= 56.0b3``` ⭢ ```latest``` on all platforms
-
-### Locales
-* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN``` are Tier 1 and required to be tested
-
-### Update Channels
-* ```beta-cdntest``` is used for testing staged updates
-* ```beta``` is used for testing in production updates
-
-## Developer Edition
-### Versions
-* ```<= 56.0b2``` ⭢ ```56.0b3``` ⭢ ```latest``` on all platforms
-* ```>= 56.0b3``` ⭢ ```latest``` on all platforms
-
-### Locales
-* Tier 1: ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
-
-### Update Channels
-There are two update channels used to verify Developer Edition build updates.
-* Staging: ```aurora-cdntest```
-* Production: ```aurora```
-
-### Tests
-* **Manual**: verifies a manual check for updates works
-* **Background**: verifies an automated update in the background works, requires modified user.js file
-
-### Platforms
-| Operating System      | Architecture | Build |
-|-----------------------|--------------|-------|
-| Windows 10            | 64-bit       | 64-bit| 
-| Windows 7             | 64-bit       | 32-bit|
-| Mac OS 10.13          | 64-bit       | 64-bit|
-| Ubuntu LTS            | 64-bit       | 64-bit|
-| Windows XP/Vista¹     | 32-bit       | 32-bit|
-
-¹ *Windows XP & Vista are still utilized for ESR52*
-
-### Reporting
-Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
-
-For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
-
-## Nightly
-Updates for Nightly are not currently tested on a regular basis.
