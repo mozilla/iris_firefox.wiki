@@ -49,8 +49,9 @@ Updates on the Whats New Page (WNP) are run only on RC builds and Dot Releases. 
 
 * **Locales**: tested to ensure they receive the WNP or not, depending on the specification
 * **Conditions**:
-  * en-US build, not signed in to Firefox Account > [Pocket signup page](https://user-images.githubusercontent.com/205591/44817612-dadc8b00-ab9a-11e8-9256-80174a3c640c.png)
-  * l10n build, not signed in to Firefox Account > [FxA signup page](https://user-images.githubusercontent.com/205591/44820933-fe5a0280-aba7-11e8-9bf5-e766df722c42.png)
+  * Not signed in to Firefox Account
+    * en-US build: [Pocket signup page](https://user-images.githubusercontent.com/205591/44817612-dadc8b00-ab9a-11e8-9256-80174a3c640c.png)
+    * l10n build: [FxA signup page](https://user-images.githubusercontent.com/205591/44820933-fe5a0280-aba7-11e8-9bf5-e766df722c42.png)
   * Signed in to Firefox Account
     * No mobile device sync'd
       * Send To widget [supported locale](https://github.com/mozilla/bedrock/blob/master/bedrock/settings/base.py#L1214) > [sendto widget page](https://user-images.githubusercontent.com/205591/44810419-83342480-ab86-11e8-8a3f-bb694ff430e7.png)
