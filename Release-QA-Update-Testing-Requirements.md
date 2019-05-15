@@ -1,4 +1,9 @@
 ## Update Testing Workflow
+### Coverage Matrix
+| Condition | Release | Beta | DevEdition | ESR |
+|-|-|-|-|-|
+| **Locales** <td colspan=4> ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
+
 ### Platforms
 | Operating System      | CPU Architecture | Build Architecture |
 |-----------------------|------------------|--------------------|
@@ -75,12 +80,11 @@ A *watershed* defines an intermediate version that earlier versions of Firefox m
 * ```>= 56.0b3``` ⭢ ```latest``` on all platforms
 
 ### Locales
-* Tier 1: ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
+* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN``` are Tier 1 and required to be tested
 
 ### Update Channels
-There are two update channels used to verify Beta build updates.
-* Staging: ```beta-cdntest```
-* Production: ```beta```
+* ```beta-cdntest``` is used for testing staged updates
+* ```beta``` is used for testing in production updates
 
 ## Developer Edition
 ### Versions
