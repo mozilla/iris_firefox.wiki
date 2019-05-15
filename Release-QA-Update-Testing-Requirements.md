@@ -1,4 +1,8 @@
 ## Update Testing Workflow
+### Tests
+* **Manual**: verifies a manual check for updates works
+* **Background**: verifies an automated update in the background works, requires modified user.js file
+
 ### Platforms
 | Operating System      | Architecture | Build |
 |-----------------------|--------------|-------|
@@ -6,7 +10,7 @@
 | Windows 7             | 64-bit       | 32-bit|
 | Mac OS 10.13          | 64-bit       | 64-bit|
 | Ubuntu LTS            | 64-bit       | 64-bit|
-| Windows XP/Vista¹      | 32-bit       | 32-bit|
+| Windows XP/Vista¹     | 32-bit       | 32-bit|
 
 ¹ *Windows XP & Vista are still utilized for ESR52*
 
@@ -15,12 +19,11 @@ Once update tests are completed a sign-off email is sent to the release sign-off
 
 For more information on the update testing sign-off workflow please see the [Build Updates Sign-off Flows](https://docs.google.com/document/d/1t1ttKtQWYveFv1tdNTrkonL4tr3wa67GiCUOw7Q5iks/edit) document.
 
-### Test Types
-* **Manual**: verifies a manual check for updates works
-* **Background**: verifies an automated update in the background works, requires modified user.js file
-
 ## Release
 All releases including regularly scheduled releases, point-releases, and chemspills must be tested.
+### Locales
+The following locales are considered tier-1 and should be tested on all releases:
+* ```ar, de, en-US, es-ES, fr, ja, ja-JP-mac, ko, pl, pt-PT, ru, tr, vi, zh-CN```
 
 ### Update Channels
 There are three update channels used to verify release build updates.
