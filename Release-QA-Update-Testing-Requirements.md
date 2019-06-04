@@ -117,6 +117,7 @@ Any given release may receive a Whats New Page as defined in a release-specific 
 
 ¹ *Send-to Widget support varies release to release as defined in [bedrock/settings/base.py](https://github.com/mozilla/bedrock/blob/master/bedrock/settings/base.py#L1214)*<br>
 ² *What's New Page support varies release to release as defined in a release-specific bug*
+Note: > Not all releases have a WNP, this may need to be subject to manual testing in the short term
 
 ## Reporting
 Once update tests are completed a sign-off email is sent to the release sign-off team using one of these [templates](https://wiki.mozilla.org/QA/Ondemand_Update_Tests#Reporting).
