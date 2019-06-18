@@ -15,7 +15,7 @@
 2. Clone the Iris repo.
 ```
 cd ~
-git clone https://github.com/mozilla/iris
+git clone https://github.com/mozilla/iris_firefox
 ```
 3. Run the Mac bootstrap script.
 ```
