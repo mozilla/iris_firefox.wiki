@@ -6,7 +6,7 @@ The full range of command-line arguments for Iris is contained in `parse_args.py
 
 ### The most frequently used arguments:
 
-**target Positional argument to specify test target
+**target Positional argument to specify test target**
 
 This is the name of the target to run tests on. 
 
