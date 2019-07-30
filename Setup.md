@@ -29,7 +29,7 @@ cd iris
 cd ~/iris
 pipenv install
 pipenv shell
-iris
+iris firefox
 ````
 <hr>
 
@@ -44,7 +44,7 @@ Windows 7 requires [Powershell 3](https://www.microsoft.com/en-us/download/detai
 3. Run the following commands. Note: The script will prompt you to restart the terminal twice. 
 
 ```
-git clone https://github.com/mozilla/iris
+git clone https://github.com/mozilla/iris_firefox
 cd iris
 bootstrap\bootstrap.sh
 ```
@@ -59,7 +59,7 @@ pipenv shell
 5. Run Iris.
 
 ```
-iris
+iris firefox
 ```
 
 <hr>
@@ -70,7 +70,7 @@ iris
 2. Launch the terminal and run the following commands.
 ```
 cd ~
-git clone https://github.com/mozilla/iris
+git clone https://github.com/mozilla/iris_firefox
 cd iris
 ./bootstrap/bootstrap.sh
 ```
@@ -80,7 +80,7 @@ Note: This will take around 10 minutes to download, compile, and install depende
 ```
 pipenv install
 pipenv shell
-iris
+iris firefox
 ```
 <hr>
 
@@ -108,6 +108,6 @@ To do this follow:
 1. On the Password and Keys panel, right-click on the "Default keyring," and choose "Change Password."
 ![linux keyring](https://farm8.staticflickr.com/7740/17159959750_ba5b675b00_b.jpg)
 
-2. Leave new password blanc 
+2. Leave new password blank 
 
 From now on, you won't be prompted to unlock the default keyring.
