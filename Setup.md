@@ -11,7 +11,7 @@
 <hr>
 
 ## Mac instructions:
-* macOS Dock setup - The Dock dynamically resizes depending on how many apps are in it.  Iris has some tests that will fail if there are too many apps tied to the Dock.  To ensure the system running Iris has a properly sized Dock during Iris run, please do the following (note: this will reset all of the contents of the Dock). 
+macOS Dock setup - The Dock dynamically resizes depending on how many apps are in it.  Iris has some tests that will fail if there are too many apps tied to the Dock.  To ensure the system running Iris has a properly sized Dock during Iris run, please do the following (note: this will reset all of the contents of the Dock). 
 
 In the terminal, type ```defaults delete com.apple.dock; killall Dock``` and hit return.   Then, remove several apps from the dock until the Dock ceases to resize (get larger vertically), then remove a couple more apps to allow for Firefox to open and not cause the dock to resize at Iris runtime.
 
