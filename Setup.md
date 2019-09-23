@@ -26,9 +26,9 @@ git clone https://github.com/mozilla/iris_firefox
 cd iris
 ./bootstrap/bootstrap.sh
 ```
-4. Run this command and follow instructions to agree to terms of service.
+4. Run this command to agree to xcode terms of service.
 ```
-sudo xcodebuild -license
+sudo xcodebuild -license accept
 ```
 5. **Restart** your Mac in order for certain libraries to be recognized.
 6. In System Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
