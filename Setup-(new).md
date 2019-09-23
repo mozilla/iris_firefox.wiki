@@ -7,7 +7,7 @@ These are the setup instructions for the Iris core package work, as tracked in #
 $ pipenv --rm
 $ pipenv lock --clear
 ```
-* Install the virtualenv.
+* Install the virtualenv. Note that this step might take several minutes. 
 ```
 $ pipenv install
 $ pipenv shell
@@ -40,7 +40,7 @@ $ iris -k
 $ pipenv --rm
 $ pipenv lock --clear
 ```
-* Install the virtualenv.
+* Install the virtualenv. Note that this step might take several minutes. 
 ```
 $ pipenv install
 $ pipenv shell
