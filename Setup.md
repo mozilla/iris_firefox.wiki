@@ -26,9 +26,13 @@ git clone https://github.com/mozilla/iris_firefox
 cd iris
 ./bootstrap/bootstrap.sh
 ```
-4. **Restart** your Mac in order for certain libraries to be recognized.
-5. In System Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
-6. Launch Iris.
+4. Run this command and follow instructions to agree to terms of service.
+```
+sudo xcodebuild -license
+```
+5. **Restart** your Mac in order for certain libraries to be recognized.
+6. In System Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
+7. Launch Iris.
 ```
 cd ~/iris
 pipenv install
