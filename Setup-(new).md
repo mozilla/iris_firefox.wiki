@@ -7,18 +7,16 @@ These are the setup instructions for the Iris core package work, as tracked in #
 $ pipenv --rm
 $ pipenv lock --clear
 ```
-* Install the virtualenv. Note that this step might take several minutes. 
+* Install the virtualenv.  
 ```
 $ pipenv install
 $ pipenv shell
 ```
 * Set environment variables.
-
 ```
 $ export PYTHONPATH=$PWD
 $ export IRIS_CODE_ROOT=$PWD
 ```
-
 2. Run a basic test that only accesses the Iris API and nothing else. (optional)
 ```
 $ api-test
@@ -39,11 +37,6 @@ $ iris -k
 ```
 $ pipenv --rm
 $ pipenv lock --clear
-```
-* Install the virtualenv. Note that this step might take several minutes. 
-```
-$ pipenv install
-$ pipenv shell
 ```
 * Set environment variables
 ```
