@@ -1,3 +1,15 @@
+NOTE:
+<br>
+This document is now outdated. You should not need new instructions to run the project when we land the changes. You should be able to use the original setup document and it should work exactly the same. 
+
+Keeping this document here for the meantime in case we need to change our mind.
+
+<hr>
+
+
+
+
+
 These are the setup instructions for the Iris core package work, as tracked in #3875. Eventually these will replace the existing instructions.
 
 **Mac/Linux:**
