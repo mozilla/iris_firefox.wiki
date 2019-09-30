@@ -34,7 +34,7 @@ sudo xcodebuild -license accept
 6. In System Preferences, go to Mission Control and change the keyboard shortcut for "Application Windows" to "-", or none.
 7. Launch Iris.
 ```
-cd ~/iris
+cd ~/iris_firefox
 pipenv install
 pipenv shell
 iris firefox
@@ -53,7 +53,7 @@ Windows 7 requires [Powershell 3](https://www.microsoft.com/en-us/download/detai
 
 ```
 git clone https://github.com/mozilla/iris_firefox
-cd iris
+cd iris_firefox
 bootstrap\bootstrap.sh
 ```
 
@@ -79,7 +79,7 @@ iris firefox
 ```
 cd ~
 git clone https://github.com/mozilla/iris_firefox
-cd iris
+cd iris_firefox
 ./bootstrap/bootstrap.sh
 ```
 Note: This will take around 10 minutes to download, compile, and install dependencies.
