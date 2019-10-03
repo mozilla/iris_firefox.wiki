@@ -1,4 +1,4 @@
-The full range of command-line arguments for Iris is contained in `parse_args.py`, but this is a quick start if you don't feel like reading that file. These are listed from most to least important.
+The full range of command-line arguments for Iris is viewed by passing in the `-h` flag, but this is a quick start. These are listed from most to least important.
 
 
 ***
