@@ -7,6 +7,7 @@
 * All instructions assume that Git is already installed.
 * Recommended supported screen resolution is 1920 x 1080 for Windows and Linux, default for display (2880 x 1800 for retina Mac and 1440 x 900 for non-retina Mac)
 * **Important:** when running Iris, make sure that no Firefox instances are open or visible, including launcher/dock icons not present by default, as these will interfere with Iris itself. Also, keep in mind that when Iris is running, it will be commanding all user input, so don't run it while you are actively working on something else.
+* **Wayland on Linux:** when running Iris on Linux make sure you're using **GNOME X11** as your desktop environment. This is currently the only desktop environment that has been tested and is supported at this time.
 
 <hr>
 
