@@ -5,6 +5,7 @@ The `master` branch contains the latest stable version of the project. During th
 * Each branch must be named for the issue that it addresses, e.g. `issue_250`. 
 * Requests for review - and code approvals - are done in the GitHub issue or the pull request.
 * Commit messages should be descriptive and follow proper spelling and grammar.
+-- The commit message should ideally be phrased to finish the statement "Applying this patch will ________" Using that format will also encourage you to write your commit message in the present tense: “Fix bug” and not “Fixed bug.”
 
 ### Getting your code into Iris
 
