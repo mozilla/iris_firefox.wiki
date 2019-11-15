@@ -72,14 +72,13 @@ It should be noted that some of the default search code tests will be skipped de
 ```
 ./tools/run_update_suite.sh:
 
-    -l | --locales=comma separated list of locales to test [eg. en-US,fr,de,etc]
-    -v | --versions=comma separated list of versions to test [eg. 64.0b10,65.0,etc]
+    -b | --builds=comma separated list of builds to test in <version>_<locale> notation [eg. 64.0b10_en-US,66.0b1_de,etc]
     -u | --channel=update channel to test [release,beta,beta-cdntest,etc]
     -t | --tests=comma separated list of additional tests/test-groups to run [eg. clear_recent_history,bookmarks,etc.]
 ```
 
 **Example:**
 ```
-./tools/run_update_suite.sh --locales=en-US,fr,de --versions=64.0b10,65.0b11,63.0b5 --channel=beta-cdntest --tests=clear_all_history
+./tools/run_update_suite.sh --builds=64.0b10_en-US,64.0b10_de,64.0b10_fr --channel=beta-cdntest --tests=clear_all_history
 ```
-The above example will test `64.0b10 en-US`, `65.0b11 fr`, and `63.0b5 de` updates on the `beta-cdntest` channel, running the `clear_all_history` test after the update and search code tests have been performed.
+The above example will test `64.0b10 en-US`, `64.0b10 fr`, and `64.0b10 de` updates on the `beta-cdntest` channel, running the `clear_all_history` test after the update and search code tests have been performed.
