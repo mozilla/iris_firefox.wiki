@@ -6,7 +6,8 @@ This document will explain the process the Iris test case development team shoul
 ### Triaging results
 Look at each test reported as Fail or Error in IrisHub to determine if the failure is an Iris issue or potentially a Firefox bug.  This may require running the test locally on affected platform(s).
 In any case, file a NEW issue in GitHub to “Fix (test_case)”.  Please do not open previous issues for the same test. In the new issue provide the following information:
-* Add a link to the TestRail test associated with the iris test case
+* Add a link to the TestRail test associated with the iris test case. 
+   * (https://testrail.stage.mozaws.net/index.php?/suites/view/ test ID # here)
 * A brief description of failure. At minimum, provide which test assert is failing or which helper is throwing an error.
 * Label the issue with 
    * `Priority: High`
