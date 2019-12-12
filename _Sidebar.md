@@ -27,7 +27,7 @@
 * [Getting code into Iris](https://github.com/mozilla/iris_firefox/wiki/Developer-workflow)
 * [Communicating with the team](https://github.com/mozilla/iris_firefox/wiki/Communicating-with-the-Iris-team)
 * [Sheriff and merge process](https://github.com/mozilla/iris_firefox/wiki/Sheriff-and-merge-process)
-* [Monitoring nightly test runs](https://github.com/mozilla/iris_firefox/wiki/Monitoring-Cron-Jobs)
+* [Monitoring daily test runs](https://github.com/mozilla/iris_firefox/wiki/Daily-Beta-Test-Run-Results)
 
 **Release QA Team Workflow**
 * [Update Testing Requirements](https://github.com/mozilla/iris_firefox/wiki/Release-QA-Update-Testing-Requirements)
