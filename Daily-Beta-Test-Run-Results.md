@@ -5,7 +5,7 @@ This document will explain the process the Iris test case development team shoul
 ## Process explained
 ### Triaging results
 Look at each test reported as Fail or Error in IrisHub to determine if the failure is an Iris issue or potentially a Firefox bug.  This may require running the test locally on affected platform(s).
-In any case, file a NEW issue in GitHub to “Fix <test case>”. Please do not open previous issues for the same test. In the new issue provide the following information:
+In any case, file a NEW issue in GitHub to “Fix (test_case)”.  Please do not open previous issues for the same test. In the new issue provide the following information:
 * Add a link to the TestRail test associated with the iris test case
 * A brief description of failure. At minimum, provide which test assert is failing or which helper is throwing an error.
 * Label the issue with 
@@ -17,7 +17,7 @@ In any case, file a NEW issue in GitHub to “Fix <test case>”. Please do not 
    * `Disabled: Iris`
 * If the problem is believed to be a Firefox bug, even if not confirmed yet, add the Label: 
    * `Disabled: Firefox`
-* Post a link the  TestRail test case associated with this Iris test and give a brief explanation of the failure in #qa-iris-failures in slack
+* Post a link to the TestRail test case associated with this Iris test and give a brief explanation of the failure in #qa-iris-failures in slack.  (https://testrail.stage.mozaws.net/index.php?/suites/view/ test ID # here
 * Then create a branch from dev, ie. issue_<####>_d and blocked_by for each OS the affected test referencing the GitHub issue. 
 * Close the issue_<####>_d branch. 
 * Leave the GitHub issue open and assign it to Tracy (for admin tasks. see below)
