@@ -17,9 +17,9 @@ In any case, file a NEW issue in GitHub to “Fix (test_case)”.  Please do not
    * `Disabled: Iris`
 * If the problem is believed to be a Firefox bug, even if not confirmed yet, add the Label: 
    * `Disabled: Firefox`
-* Post a link to the TestRail test case associated with this Iris test and give a brief explanation of the failure in #qa-iris-failures in slack.  (https://testrail.stage.mozaws.net/index.php?/suites/view/ test ID # here
-* Then create a branch from dev, ie. issue_<####>_d and blocked_by for each OS the affected test referencing the GitHub issue. 
-* Close the issue_<####>_d branch. 
+* Post a link to the TestRail test case associated with this Iris test and give a brief explanation of the failure in #qa-iris-failures in slack.  (https://testrail.stage.mozaws.net/index.php?/suites/view/ test ID # here)
+* Then create a branch from dev, ie. issue_1234_d. In the affected test, blocked_by issue_1234 for each OS the test affects. 
+* Close the issue_1234_d branch. 
 * Leave the GitHub issue open and assign it to Tracy (for admin tasks. see below)
 
 
@@ -27,7 +27,7 @@ In any case, file a NEW issue in GitHub to “Fix (test_case)”.  Please do not
 The triage process above will give us two main paths of work to follow:
 #### Firefox bugs
 The first path of work is when a test failure is confirmed to be a Firefox bug, In this case, we need to be notified by RelQA with the bug number. When that happens, add the bug number to the previously opened GitHub issue. These issues will remain in this state until we are notified the Firefox bug has been fixed. When that occurs, change the Priority label in the Iris issue to `Priority: Critical`.  These issues become first priority to work on:
-* Create a branch from dev:  issue_<####>
+* Create a branch from dev based on the open issue.
 * In that working branch, remove the blocked_by status from the test case.
 * Ensure the re-enabled test case PASSes on all platforms (perhaps additional work is required, In that case, do what is necessary to make the test pass)
 * Then get review and land the fix to re-enable the test on dev
@@ -37,7 +37,7 @@ The first path of work is when a test failure is confirmed to be a Firefox bug, 
 The second process is for fixing Iris tests failing due to issue(s) that are not Firefox bugs.
 In GitHub go to Issues > Labels > select ‘Disabled: Iris’ and sort by oldest. Work on the oldest issues first:
 * Assign the issue to yourself.
-* Create a branch from dev: issue_<####>
+* Create a branch from dev: issue_####
 * In that working branch, remove the blocked_by status from the test case
 * Investigate and fix the test to ensure it PASSes on all platforms 
 * Then get review and land fix on dev
