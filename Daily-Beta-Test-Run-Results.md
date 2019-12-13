@@ -11,6 +11,7 @@ In any case, file a NEW issue in GitHub to “Fix (test_case)”.  Please do not
 * A brief description of failure. At minimum, provide which test assert is failing or which helper is throwing an error.
 * Label the issue with 
    * `Priority: High`
+   * `Test: regression`
    * `OS: All` (or each platform the issue affects)
    * `Suite:` (test group)
    * `Target: Firefox`
